@@ -1,0 +1,280 @@
+[0.025s] Invoking command in '/home/mark/software/analog_garage/ad_messages/build/ad_messages': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/mark/software/analog_garage/ad_messages/build/ad_messages -- -j1 -l1
+[0.071s] -- Found ament_cmake: 2.5.4 (/opt/ros/jazzy/share/ament_cmake/cmake)
+[0.102s] -- Found Python3: /usr/bin/python3 (found version "3.12.3") found components: Interpreter 
+[0.256s] -- Found std_msgs: 5.3.6 (/opt/ros/jazzy/share/std_msgs/cmake)
+[0.295s] -- Found rosidl_generator_c: 4.6.6 (/opt/ros/jazzy/share/rosidl_generator_c/cmake)
+[0.317s] -- Found rosidl_generator_cpp: 4.6.6 (/opt/ros/jazzy/share/rosidl_generator_cpp/cmake)
+[0.345s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[0.364s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[0.390s] -- Found rosidl_default_generators: 1.6.0 (/opt/ros/jazzy/share/rosidl_default_generators/cmake)
+[0.398s] -- Found rosidl_adapter: 4.6.6 (/opt/ros/jazzy/share/rosidl_adapter/cmake)
+[0.827s] -- Found ament_cmake_ros: 0.12.0 (/opt/ros/jazzy/share/ament_cmake_ros/cmake)
+[1.227s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[1.345s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[1.349s] -- Found python_cmake_module: 0.11.1 (/opt/ros/jazzy/share/python_cmake_module/cmake)
+[1.837s] -- Found Python3: /usr/bin/python3 (found version "3.12.3") found components: Interpreter Development NumPy Development.Module Development.Embed 
+[1.890s] -- Configuring done (1.8s)
+[2.016s] -- Generating done (0.1s)
+[2.085s] -- Build files have been written to: /home/mark/software/analog_garage/ad_messages/build/ad_messages
+[2.192s] [  1%] [34m[1mGenerating type hashes for ROS interfaces[0m
+[2.581s] [  1%] Built target ad_messages__rosidl_generator_type_description
+[2.619s] [  3%] [34m[1mGenerating C code for ROS interfaces[0m
+[3.200s] [  5%] [32mBuilding C object CMakeFiles/ad_messages__rosidl_generator_c.dir/rosidl_generator_c/ad_messages/msg/detail/proximity__description.c.o[0m
+[3.244s] [  7%] [32mBuilding C object CMakeFiles/ad_messages__rosidl_generator_c.dir/rosidl_generator_c/ad_messages/msg/detail/proximity__functions.c.o[0m
+[3.342s] [  9%] [32mBuilding C object CMakeFiles/ad_messages__rosidl_generator_c.dir/rosidl_generator_c/ad_messages/msg/detail/proximity__type_support.c.o[0m
+[3.421s] [ 11%] [32mBuilding C object CMakeFiles/ad_messages__rosidl_generator_c.dir/rosidl_generator_c/ad_messages/msg/detail/e_stop__description.c.o[0m
+[3.531s] [ 12%] [32mBuilding C object CMakeFiles/ad_messages__rosidl_generator_c.dir/rosidl_generator_c/ad_messages/msg/detail/e_stop__functions.c.o[0m
+[3.666s] [ 14%] [32mBuilding C object CMakeFiles/ad_messages__rosidl_generator_c.dir/rosidl_generator_c/ad_messages/msg/detail/e_stop__type_support.c.o[0m
+[3.793s] [ 16%] [32mBuilding C object CMakeFiles/ad_messages__rosidl_generator_c.dir/rosidl_generator_c/ad_messages/msg/detail/speed_control__description.c.o[0m
+[3.915s] [ 18%] [32mBuilding C object CMakeFiles/ad_messages__rosidl_generator_c.dir/rosidl_generator_c/ad_messages/msg/detail/speed_control__functions.c.o[0m
+[4.113s] [ 20%] [32mBuilding C object CMakeFiles/ad_messages__rosidl_generator_c.dir/rosidl_generator_c/ad_messages/msg/detail/speed_control__type_support.c.o[0m
+[4.183s] [ 22%] [32m[1mLinking C shared library libad_messages__rosidl_generator_c.so[0m
+[4.303s] [ 22%] Built target ad_messages__rosidl_generator_c
+[4.354s] [ 24%] [34m[1mGenerating C introspection for ROS interfaces[0m
+[5.795s] [ 25%] [32mBuilding C object CMakeFiles/ad_messages__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/ad_messages/msg/detail/proximity__type_support.c.o[0m
+[5.917s] [ 27%] [32mBuilding C object CMakeFiles/ad_messages__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/ad_messages/msg/detail/e_stop__type_support.c.o[0m
+[6.072s] [ 29%] [32mBuilding C object CMakeFiles/ad_messages__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/ad_messages/msg/detail/speed_control__type_support.c.o[0m
+[6.191s] [ 31%] [32m[1mLinking C shared library libad_messages__rosidl_typesupport_introspection_c.so[0m
+[6.288s] [ 31%] Built target ad_messages__rosidl_typesupport_introspection_c
+[6.353s] [ 33%] [34m[1mGenerating C type support for eProsima Fast-RTPS[0m
+[7.533s] [ 35%] [32mBuilding CXX object CMakeFiles/ad_messages__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/ad_messages/msg/detail/proximity__type_support_c.cpp.o[0m
+[9.327s] [ 37%] [32mBuilding CXX object CMakeFiles/ad_messages__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/ad_messages/msg/detail/e_stop__type_support_c.cpp.o[0m
+[11.060s] [ 38%] [32mBuilding CXX object CMakeFiles/ad_messages__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/ad_messages/msg/detail/speed_control__type_support_c.cpp.o[0m
+[12.714s] [ 40%] [32m[1mLinking CXX shared library libad_messages__rosidl_typesupport_fastrtps_c.so[0m
+[12.963s] [ 40%] Built target ad_messages__rosidl_typesupport_fastrtps_c
+[13.002s] [ 42%] [34m[1mGenerating C type support dispatch for ROS interfaces[0m
+[14.453s] [ 44%] [32mBuilding CXX object CMakeFiles/ad_messages__rosidl_typesupport_c.dir/rosidl_typesupport_c/ad_messages/msg/proximity__type_support.cpp.o[0m
+[14.667s] [ 46%] [32mBuilding CXX object CMakeFiles/ad_messages__rosidl_typesupport_c.dir/rosidl_typesupport_c/ad_messages/msg/e_stop__type_support.cpp.o[0m
+[14.784s] [ 48%] [32mBuilding CXX object CMakeFiles/ad_messages__rosidl_typesupport_c.dir/rosidl_typesupport_c/ad_messages/msg/speed_control__type_support.cpp.o[0m
+[14.915s] [ 50%] [32m[1mLinking CXX shared library libad_messages__rosidl_typesupport_c.so[0m
+[15.070s] [ 50%] Built target ad_messages__rosidl_typesupport_c
+[15.158s] [ 51%] [34m[1mGenerating C++ code for ROS interfaces[0m
+[16.259s] [ 51%] Built target ad_messages__cpp
+[16.283s] [ 53%] [34m[1mGenerating C++ introspection for ROS interfaces[0m
+[17.350s] [ 55%] [32mBuilding CXX object CMakeFiles/ad_messages__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/ad_messages/msg/detail/proximity__type_support.cpp.o[0m
+[18.939s] [ 57%] [32mBuilding CXX object CMakeFiles/ad_messages__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/ad_messages/msg/detail/e_stop__type_support.cpp.o[0m
+[20.094s] [ 59%] [32mBuilding CXX object CMakeFiles/ad_messages__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/ad_messages/msg/detail/speed_control__type_support.cpp.o[0m
+[22.280s] [ 61%] [32m[1mLinking CXX shared library libad_messages__rosidl_typesupport_introspection_cpp.so[0m
+[22.627s] [ 61%] Built target ad_messages__rosidl_typesupport_introspection_cpp
+[22.649s] [ 62%] [34m[1mGenerating C++ type support dispatch for ROS interfaces[0m
+[23.208s] [ 64%] [32mBuilding CXX object CMakeFiles/ad_messages__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/ad_messages/msg/proximity__type_support.cpp.o[0m
+[23.835s] [ 66%] [32mBuilding CXX object CMakeFiles/ad_messages__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/ad_messages/msg/e_stop__type_support.cpp.o[0m
+[24.529s] [ 68%] [32mBuilding CXX object CMakeFiles/ad_messages__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/ad_messages/msg/speed_control__type_support.cpp.o[0m
+[25.299s] [ 70%] [32m[1mLinking CXX shared library libad_messages__rosidl_typesupport_cpp.so[0m
+[25.424s] [ 70%] Built target ad_messages__rosidl_typesupport_cpp
+[25.452s] [ 72%] [34m[1mGenerating C++ type support for eProsima Fast-RTPS[0m
+[27.182s] [ 74%] [32mBuilding CXX object CMakeFiles/ad_messages__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/ad_messages/msg/detail/dds_fastrtps/proximity__type_support.cpp.o[0m
+[29.528s] [ 75%] [32mBuilding CXX object CMakeFiles/ad_messages__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/ad_messages/msg/detail/dds_fastrtps/e_stop__type_support.cpp.o[0m
+[31.608s] [ 77%] [32mBuilding CXX object CMakeFiles/ad_messages__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/ad_messages/msg/detail/dds_fastrtps/speed_control__type_support.cpp.o[0m
+[32.779s] [ 79%] [32m[1mLinking CXX shared library libad_messages__rosidl_typesupport_fastrtps_cpp.so[0m
+[32.874s] [ 79%] Built target ad_messages__rosidl_typesupport_fastrtps_cpp
+[32.935s] [ 79%] Built target ad_messages
+[33.095s] [ 79%] Built target ament_cmake_python_copy_ad_messages
+[33.950s] running egg_info
+[34.013s] writing ad_messages.egg-info/PKG-INFO
+[34.017s] writing dependency_links to ad_messages.egg-info/dependency_links.txt
+[34.017s] writing top-level names to ad_messages.egg-info/top_level.txt
+[34.293s] reading manifest file 'ad_messages.egg-info/SOURCES.txt'
+[34.297s] writing manifest file 'ad_messages.egg-info/SOURCES.txt'
+[34.420s] [ 79%] Built target ament_cmake_python_build_ad_messages_egg
+[34.504s] [ 81%] [34m[1mGenerating Python code for ROS interfaces[0m
+[37.125s] [ 81%] Built target ad_messages__py
+[37.189s] [ 83%] [32mBuilding C object CMakeFiles/ad_messages__rosidl_generator_py.dir/rosidl_generator_py/ad_messages/msg/_proximity_s.c.o[0m
+[37.488s] [ 85%] [32mBuilding C object CMakeFiles/ad_messages__rosidl_generator_py.dir/rosidl_generator_py/ad_messages/msg/_e_stop_s.c.o[0m
+[37.870s] [ 87%] [32mBuilding C object CMakeFiles/ad_messages__rosidl_generator_py.dir/rosidl_generator_py/ad_messages/msg/_speed_control_s.c.o[0m
+[38.804s] [ 88%] [32m[1mLinking C shared library libad_messages__rosidl_generator_py.so[0m
+[38.990s] [ 88%] Built target ad_messages__rosidl_generator_py
+[39.095s] [ 90%] [32mBuilding C object CMakeFiles/ad_messages_s__rosidl_typesupport_fastrtps_c.dir/rosidl_generator_py/ad_messages/_ad_messages_s.ep.rosidl_typesupport_fastrtps_c.c.o[0m
+[39.679s] [ 92%] [32m[1mLinking C shared module rosidl_generator_py/ad_messages/ad_messages_s__rosidl_typesupport_fastrtps_c.so[0m
+[39.745s] [ 92%] Built target ad_messages_s__rosidl_typesupport_fastrtps_c
+[39.789s] [ 94%] [32mBuilding C object CMakeFiles/ad_messages_s__rosidl_typesupport_introspection_c.dir/rosidl_generator_py/ad_messages/_ad_messages_s.ep.rosidl_typesupport_introspection_c.c.o[0m
+[39.982s] [ 96%] [32m[1mLinking C shared module rosidl_generator_py/ad_messages/ad_messages_s__rosidl_typesupport_introspection_c.so[0m
+[40.042s] [ 96%] Built target ad_messages_s__rosidl_typesupport_introspection_c
+[40.109s] [ 98%] [32mBuilding C object CMakeFiles/ad_messages_s__rosidl_typesupport_c.dir/rosidl_generator_py/ad_messages/_ad_messages_s.ep.rosidl_typesupport_c.c.o[0m
+[40.440s] [100%] [32m[1mLinking C shared module rosidl_generator_py/ad_messages/ad_messages_s__rosidl_typesupport_c.so[0m
+[40.571s] [100%] Built target ad_messages_s__rosidl_typesupport_c
+[40.609s] Invoked command in '/home/mark/software/analog_garage/ad_messages/build/ad_messages' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/mark/software/analog_garage/ad_messages/build/ad_messages -- -j1 -l1
+[40.640s] Invoking command in '/home/mark/software/analog_garage/ad_messages/build/ad_messages': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/mark/software/analog_garage/ad_messages/build/ad_messages
+[40.654s] -- Install configuration: ""
+[40.655s] -- Installing: /home/mark/software/analog_garage/ad_messages/install/ad_messages/share/ament_index/resource_index/rosidl_interfaces/ad_messages
+[40.656s] -- Installing: /home/mark/software/analog_garage/ad_messages/install/ad_messages/share/ad_messages/msg/Proximity.json
+[40.656s] -- Installing: /home/mark/software/analog_garage/ad_messages/install/ad_messages/share/ad_messages/msg/EStop.json
+[40.658s] -- Installing: /home/mark/software/analog_garage/ad_messages/install/ad_messages/share/ad_messages/msg/SpeedControl.json
+[40.658s] -- Up-to-date: /home/mark/software/analog_garage/ad_messages/install/ad_messages/include/ad_messages/ad_messages
+[40.661s] -- Up-to-date: /home/mark/software/analog_garage/ad_messages/install/ad_messages/include/ad_messages/ad_messages/msg
+[40.661s] -- Installing: /home/mark/software/analog_garage/ad_messages/install/ad_messages/include/ad_messages/ad_messages/msg/proximity.h
+[40.661s] -- Up-to-date: /home/mark/software/analog_garage/ad_messages/install/ad_messages/include/ad_messages/ad_messages/msg/detail
+[40.661s] -- Installing: /home/mark/software/analog_garage/ad_messages/install/ad_messages/include/ad_messages/ad_messages/msg/detail/e_stop__type_support.c
+[40.661s] -- Installing: /home/mark/software/analog_garage/ad_messages/install/ad_messages/include/ad_messages/ad_messages/msg/detail/speed_control__functions.h
+[40.661s] -- Installing: /home/mark/software/analog_garage/ad_messages/install/ad_messages/include/ad_messages/ad_messages/msg/detail/proximity__functions.h
+[40.661s] -- Installing: /home/mark/software/analog_garage/ad_messages/install/ad_messages/include/ad_messages/ad_messages/msg/detail/e_stop__struct.h
+[40.661s] -- Installing: /home/mark/software/analog_garage/ad_messages/install/ad_messages/include/ad_messages/ad_messages/msg/detail/proximity__description.c
+[40.661s] -- Installing: /home/mark/software/analog_garage/ad_messages/install/ad_messages/include/ad_messages/ad_messages/msg/detail/proximity__type_support.c
+[40.662s] -- Installing: /home/mark/software/analog_garage/ad_messages/install/ad_messages/include/ad_messages/ad_messages/msg/detail/e_stop__functions.h
+[40.662s] -- Installing: /home/mark/software/analog_garage/ad_messages/install/ad_messages/include/ad_messages/ad_messages/msg/detail/proximity__type_support.h
+[40.662s] -- Installing: /home/mark/software/analog_garage/ad_messages/install/ad_messages/include/ad_messages/ad_messages/msg/detail/speed_control__type_support.h
+[40.665s] -- Installing: /home/mark/software/analog_garage/ad_messages/install/ad_messages/include/ad_messages/ad_messages/msg/detail/speed_control__description.c
+[40.665s] -- Installing: /home/mark/software/analog_garage/ad_messages/install/ad_messages/include/ad_messages/ad_messages/msg/detail/speed_control__struct.h
+[40.665s] -- Installing: /home/mark/software/analog_garage/ad_messages/install/ad_messages/include/ad_messages/ad_messages/msg/detail/speed_control__type_support.c
+[40.665s] -- Installing: /home/mark/software/analog_garage/ad_messages/install/ad_messages/include/ad_messages/ad_messages/msg/detail/e_stop__description.c
+[40.665s] -- Installing: /home/mark/software/analog_garage/ad_messages/install/ad_messages/include/ad_messages/ad_messages/msg/detail/e_stop__functions.c
+[40.668s] -- Installing: /home/mark/software/analog_garage/ad_messages/install/ad_messages/include/ad_messages/ad_messages/msg/detail/proximity__functions.c
+[40.669s] -- Installing: /home/mark/software/analog_garage/ad_messages/install/ad_messages/include/ad_messages/ad_messages/msg/detail/speed_control__functions.c
+[40.669s] -- Installing: /home/mark/software/analog_garage/ad_messages/install/ad_messages/include/ad_messages/ad_messages/msg/detail/e_stop__type_support.h
+[40.669s] -- Installing: /home/mark/software/analog_garage/ad_messages/install/ad_messages/include/ad_messages/ad_messages/msg/detail/proximity__struct.h
+[40.669s] -- Installing: /home/mark/software/analog_garage/ad_messages/install/ad_messages/include/ad_messages/ad_messages/msg/e_stop.h
+[40.669s] -- Up-to-date: /home/mark/software/analog_garage/ad_messages/install/ad_messages/include/ad_messages/ad_messages/msg/rosidl_generator_c__visibility_control.h
+[40.669s] -- Installing: /home/mark/software/analog_garage/ad_messages/install/ad_messages/include/ad_messages/ad_messages/msg/speed_control.h
+[40.669s] -- Up-to-date: /home/mark/software/analog_garage/ad_messages/install/ad_messages/share/ad_messages/environment/library_path.sh
+[40.669s] -- Up-to-date: /home/mark/software/analog_garage/ad_messages/install/ad_messages/share/ad_messages/environment/library_path.dsv
+[40.670s] -- Installing: /home/mark/software/analog_garage/ad_messages/install/ad_messages/lib/libad_messages__rosidl_generator_c.so
+[40.670s] -- Set non-toolchain portion of runtime path of "/home/mark/software/analog_garage/ad_messages/install/ad_messages/lib/libad_messages__rosidl_generator_c.so" to ""
+[40.670s] -- Up-to-date: /home/mark/software/analog_garage/ad_messages/install/ad_messages/include/ad_messages/ad_messages
+[40.670s] -- Up-to-date: /home/mark/software/analog_garage/ad_messages/install/ad_messages/include/ad_messages/ad_messages/msg
+[40.670s] -- Up-to-date: /home/mark/software/analog_garage/ad_messages/install/ad_messages/include/ad_messages/ad_messages/msg/rosidl_typesupport_fastrtps_c__visibility_control.h
+[40.670s] -- Up-to-date: /home/mark/software/analog_garage/ad_messages/install/ad_messages/include/ad_messages/ad_messages/msg/detail
+[40.671s] -- Installing: /home/mark/software/analog_garage/ad_messages/install/ad_messages/include/ad_messages/ad_messages/msg/detail/e_stop__rosidl_typesupport_fastrtps_c.h
+[40.671s] -- Installing: /home/mark/software/analog_garage/ad_messages/install/ad_messages/include/ad_messages/ad_messages/msg/detail/speed_control__rosidl_typesupport_fastrtps_c.h
+[40.673s] -- Installing: /home/mark/software/analog_garage/ad_messages/install/ad_messages/include/ad_messages/ad_messages/msg/detail/proximity__rosidl_typesupport_fastrtps_c.h
+[40.673s] -- Installing: /home/mark/software/analog_garage/ad_messages/install/ad_messages/lib/libad_messages__rosidl_typesupport_fastrtps_c.so
+[40.673s] -- Set non-toolchain portion of runtime path of "/home/mark/software/analog_garage/ad_messages/install/ad_messages/lib/libad_messages__rosidl_typesupport_fastrtps_c.so" to ""
+[40.673s] -- Up-to-date: /home/mark/software/analog_garage/ad_messages/install/ad_messages/include/ad_messages/ad_messages
+[40.674s] -- Up-to-date: /home/mark/software/analog_garage/ad_messages/install/ad_messages/include/ad_messages/ad_messages/msg
+[40.674s] -- Installing: /home/mark/software/analog_garage/ad_messages/install/ad_messages/include/ad_messages/ad_messages/msg/rosidl_generator_cpp__visibility_control.hpp
+[40.675s] -- Installing: /home/mark/software/analog_garage/ad_messages/install/ad_messages/include/ad_messages/ad_messages/msg/speed_control.hpp
+[40.675s] -- Installing: /home/mark/software/analog_garage/ad_messages/install/ad_messages/include/ad_messages/ad_messages/msg/proximity.hpp
+[40.675s] -- Up-to-date: /home/mark/software/analog_garage/ad_messages/install/ad_messages/include/ad_messages/ad_messages/msg/detail
+[40.675s] -- Installing: /home/mark/software/analog_garage/ad_messages/install/ad_messages/include/ad_messages/ad_messages/msg/detail/speed_control__traits.hpp
+[40.675s] -- Installing: /home/mark/software/analog_garage/ad_messages/install/ad_messages/include/ad_messages/ad_messages/msg/detail/e_stop__type_support.hpp
+[40.676s] -- Installing: /home/mark/software/analog_garage/ad_messages/install/ad_messages/include/ad_messages/ad_messages/msg/detail/proximity__traits.hpp
+[40.676s] -- Installing: /home/mark/software/analog_garage/ad_messages/install/ad_messages/include/ad_messages/ad_messages/msg/detail/e_stop__builder.hpp
+[40.677s] -- Installing: /home/mark/software/analog_garage/ad_messages/install/ad_messages/include/ad_messages/ad_messages/msg/detail/speed_control__builder.hpp
+[40.679s] -- Installing: /home/mark/software/analog_garage/ad_messages/install/ad_messages/include/ad_messages/ad_messages/msg/detail/speed_control__type_support.hpp
+[40.680s] -- Installing: /home/mark/software/analog_garage/ad_messages/install/ad_messages/include/ad_messages/ad_messages/msg/detail/proximity__type_support.hpp
+[40.680s] -- Installing: /home/mark/software/analog_garage/ad_messages/install/ad_messages/include/ad_messages/ad_messages/msg/detail/proximity__struct.hpp
+[40.680s] -- Installing: /home/mark/software/analog_garage/ad_messages/install/ad_messages/include/ad_messages/ad_messages/msg/detail/proximity__builder.hpp
+[40.680s] -- Installing: /home/mark/software/analog_garage/ad_messages/install/ad_messages/include/ad_messages/ad_messages/msg/detail/speed_control__struct.hpp
+[40.680s] -- Installing: /home/mark/software/analog_garage/ad_messages/install/ad_messages/include/ad_messages/ad_messages/msg/detail/e_stop__struct.hpp
+[40.680s] -- Installing: /home/mark/software/analog_garage/ad_messages/install/ad_messages/include/ad_messages/ad_messages/msg/detail/e_stop__traits.hpp
+[40.680s] -- Installing: /home/mark/software/analog_garage/ad_messages/install/ad_messages/include/ad_messages/ad_messages/msg/e_stop.hpp
+[40.687s] -- Up-to-date: /home/mark/software/analog_garage/ad_messages/install/ad_messages/include/ad_messages/ad_messages
+[40.687s] -- Up-to-date: /home/mark/software/analog_garage/ad_messages/install/ad_messages/include/ad_messages/ad_messages/msg
+[40.687s] -- Up-to-date: /home/mark/software/analog_garage/ad_messages/install/ad_messages/include/ad_messages/ad_messages/msg/rosidl_typesupport_fastrtps_cpp__visibility_control.h
+[40.687s] -- Up-to-date: /home/mark/software/analog_garage/ad_messages/install/ad_messages/include/ad_messages/ad_messages/msg/detail
+[40.687s] -- Installing: /home/mark/software/analog_garage/ad_messages/install/ad_messages/include/ad_messages/ad_messages/msg/detail/proximity__rosidl_typesupport_fastrtps_cpp.hpp
+[40.687s] -- Up-to-date: /home/mark/software/analog_garage/ad_messages/install/ad_messages/include/ad_messages/ad_messages/msg/detail/dds_fastrtps
+[40.687s] -- Installing: /home/mark/software/analog_garage/ad_messages/install/ad_messages/include/ad_messages/ad_messages/msg/detail/speed_control__rosidl_typesupport_fastrtps_cpp.hpp
+[40.687s] -- Installing: /home/mark/software/analog_garage/ad_messages/install/ad_messages/include/ad_messages/ad_messages/msg/detail/e_stop__rosidl_typesupport_fastrtps_cpp.hpp
+[40.687s] -- Installing: /home/mark/software/analog_garage/ad_messages/install/ad_messages/lib/libad_messages__rosidl_typesupport_fastrtps_cpp.so
+[40.689s] -- Set non-toolchain portion of runtime path of "/home/mark/software/analog_garage/ad_messages/install/ad_messages/lib/libad_messages__rosidl_typesupport_fastrtps_cpp.so" to ""
+[40.689s] -- Up-to-date: /home/mark/software/analog_garage/ad_messages/install/ad_messages/include/ad_messages/ad_messages
+[40.689s] -- Up-to-date: /home/mark/software/analog_garage/ad_messages/install/ad_messages/include/ad_messages/ad_messages/msg
+[40.689s] -- Up-to-date: /home/mark/software/analog_garage/ad_messages/install/ad_messages/include/ad_messages/ad_messages/msg/rosidl_typesupport_introspection_c__visibility_control.h
+[40.689s] -- Up-to-date: /home/mark/software/analog_garage/ad_messages/install/ad_messages/include/ad_messages/ad_messages/msg/detail
+[40.689s] -- Installing: /home/mark/software/analog_garage/ad_messages/install/ad_messages/include/ad_messages/ad_messages/msg/detail/e_stop__type_support.c
+[40.689s] -- Installing: /home/mark/software/analog_garage/ad_messages/install/ad_messages/include/ad_messages/ad_messages/msg/detail/speed_control__rosidl_typesupport_introspection_c.h
+[40.689s] -- Installing: /home/mark/software/analog_garage/ad_messages/install/ad_messages/include/ad_messages/ad_messages/msg/detail/proximity__type_support.c
+[40.689s] -- Installing: /home/mark/software/analog_garage/ad_messages/install/ad_messages/include/ad_messages/ad_messages/msg/detail/e_stop__rosidl_typesupport_introspection_c.h
+[40.689s] -- Installing: /home/mark/software/analog_garage/ad_messages/install/ad_messages/include/ad_messages/ad_messages/msg/detail/speed_control__type_support.c
+[40.689s] -- Installing: /home/mark/software/analog_garage/ad_messages/install/ad_messages/include/ad_messages/ad_messages/msg/detail/proximity__rosidl_typesupport_introspection_c.h
+[40.693s] -- Installing: /home/mark/software/analog_garage/ad_messages/install/ad_messages/lib/libad_messages__rosidl_typesupport_introspection_c.so
+[40.693s] -- Set non-toolchain portion of runtime path of "/home/mark/software/analog_garage/ad_messages/install/ad_messages/lib/libad_messages__rosidl_typesupport_introspection_c.so" to ""
+[40.695s] -- Installing: /home/mark/software/analog_garage/ad_messages/install/ad_messages/lib/libad_messages__rosidl_typesupport_c.so
+[40.695s] -- Set non-toolchain portion of runtime path of "/home/mark/software/analog_garage/ad_messages/install/ad_messages/lib/libad_messages__rosidl_typesupport_c.so" to ""
+[40.695s] -- Up-to-date: /home/mark/software/analog_garage/ad_messages/install/ad_messages/include/ad_messages/ad_messages
+[40.696s] -- Up-to-date: /home/mark/software/analog_garage/ad_messages/install/ad_messages/include/ad_messages/ad_messages/msg
+[40.696s] -- Up-to-date: /home/mark/software/analog_garage/ad_messages/install/ad_messages/include/ad_messages/ad_messages/msg/detail
+[40.696s] -- Installing: /home/mark/software/analog_garage/ad_messages/install/ad_messages/include/ad_messages/ad_messages/msg/detail/proximity__type_support.cpp
+[40.696s] -- Installing: /home/mark/software/analog_garage/ad_messages/install/ad_messages/include/ad_messages/ad_messages/msg/detail/e_stop__type_support.cpp
+[40.696s] -- Installing: /home/mark/software/analog_garage/ad_messages/install/ad_messages/include/ad_messages/ad_messages/msg/detail/speed_control__rosidl_typesupport_introspection_cpp.hpp
+[40.696s] -- Installing: /home/mark/software/analog_garage/ad_messages/install/ad_messages/include/ad_messages/ad_messages/msg/detail/speed_control__type_support.cpp
+[40.696s] -- Installing: /home/mark/software/analog_garage/ad_messages/install/ad_messages/include/ad_messages/ad_messages/msg/detail/e_stop__rosidl_typesupport_introspection_cpp.hpp
+[40.701s] -- Installing: /home/mark/software/analog_garage/ad_messages/install/ad_messages/include/ad_messages/ad_messages/msg/detail/proximity__rosidl_typesupport_introspection_cpp.hpp
+[40.701s] -- Installing: /home/mark/software/analog_garage/ad_messages/install/ad_messages/lib/libad_messages__rosidl_typesupport_introspection_cpp.so
+[40.701s] -- Set non-toolchain portion of runtime path of "/home/mark/software/analog_garage/ad_messages/install/ad_messages/lib/libad_messages__rosidl_typesupport_introspection_cpp.so" to ""
+[40.701s] -- Installing: /home/mark/software/analog_garage/ad_messages/install/ad_messages/lib/libad_messages__rosidl_typesupport_cpp.so
+[40.702s] -- Set non-toolchain portion of runtime path of "/home/mark/software/analog_garage/ad_messages/install/ad_messages/lib/libad_messages__rosidl_typesupport_cpp.so" to ""
+[40.702s] -- Up-to-date: /home/mark/software/analog_garage/ad_messages/install/ad_messages/share/ad_messages/environment/pythonpath.sh
+[40.702s] -- Up-to-date: /home/mark/software/analog_garage/ad_messages/install/ad_messages/share/ad_messages/environment/pythonpath.dsv
+[40.702s] -- Up-to-date: /home/mark/software/analog_garage/ad_messages/install/ad_messages/lib/python3.12/site-packages/ad_messages-0.0.0-py3.12.egg-info
+[40.702s] -- Installing: /home/mark/software/analog_garage/ad_messages/install/ad_messages/lib/python3.12/site-packages/ad_messages-0.0.0-py3.12.egg-info/PKG-INFO
+[40.702s] -- Installing: /home/mark/software/analog_garage/ad_messages/install/ad_messages/lib/python3.12/site-packages/ad_messages-0.0.0-py3.12.egg-info/top_level.txt
+[40.702s] -- Installing: /home/mark/software/analog_garage/ad_messages/install/ad_messages/lib/python3.12/site-packages/ad_messages-0.0.0-py3.12.egg-info/dependency_links.txt
+[40.702s] -- Installing: /home/mark/software/analog_garage/ad_messages/install/ad_messages/lib/python3.12/site-packages/ad_messages-0.0.0-py3.12.egg-info/SOURCES.txt
+[40.703s] -- Up-to-date: /home/mark/software/analog_garage/ad_messages/install/ad_messages/lib/python3.12/site-packages/ad_messages
+[40.703s] -- Installing: /home/mark/software/analog_garage/ad_messages/install/ad_messages/lib/python3.12/site-packages/ad_messages/_ad_messages_s.ep.rosidl_typesupport_fastrtps_c.c
+[40.705s] -- Installing: /home/mark/software/analog_garage/ad_messages/install/ad_messages/lib/python3.12/site-packages/ad_messages/ad_messages_s__rosidl_typesupport_c.so
+[40.705s] -- Installing: /home/mark/software/analog_garage/ad_messages/install/ad_messages/lib/python3.12/site-packages/ad_messages/_ad_messages_s.ep.rosidl_typesupport_c.c
+[40.706s] -- Up-to-date: /home/mark/software/analog_garage/ad_messages/install/ad_messages/lib/python3.12/site-packages/ad_messages/msg
+[40.706s] -- Installing: /home/mark/software/analog_garage/ad_messages/install/ad_messages/lib/python3.12/site-packages/ad_messages/msg/_e_stop.py
+[40.706s] -- Installing: /home/mark/software/analog_garage/ad_messages/install/ad_messages/lib/python3.12/site-packages/ad_messages/msg/_e_stop_s.c
+[40.706s] -- Installing: /home/mark/software/analog_garage/ad_messages/install/ad_messages/lib/python3.12/site-packages/ad_messages/msg/_proximity.py
+[40.709s] -- Installing: /home/mark/software/analog_garage/ad_messages/install/ad_messages/lib/python3.12/site-packages/ad_messages/msg/_speed_control.py
+[40.709s] -- Installing: /home/mark/software/analog_garage/ad_messages/install/ad_messages/lib/python3.12/site-packages/ad_messages/msg/_speed_control_s.c
+[40.710s] -- Installing: /home/mark/software/analog_garage/ad_messages/install/ad_messages/lib/python3.12/site-packages/ad_messages/msg/_proximity_s.c
+[40.710s] -- Installing: /home/mark/software/analog_garage/ad_messages/install/ad_messages/lib/python3.12/site-packages/ad_messages/msg/__init__.py
+[40.710s] -- Installing: /home/mark/software/analog_garage/ad_messages/install/ad_messages/lib/python3.12/site-packages/ad_messages/ad_messages_s__rosidl_typesupport_fastrtps_c.so
+[40.710s] -- Installing: /home/mark/software/analog_garage/ad_messages/install/ad_messages/lib/python3.12/site-packages/ad_messages/ad_messages_s__rosidl_typesupport_introspection_c.so
+[40.710s] -- Installing: /home/mark/software/analog_garage/ad_messages/install/ad_messages/lib/python3.12/site-packages/ad_messages/_ad_messages_s.ep.rosidl_typesupport_introspection_c.c
+[40.710s] -- Installing: /home/mark/software/analog_garage/ad_messages/install/ad_messages/lib/python3.12/site-packages/ad_messages/__init__.py
+[40.848s] Listing '/home/mark/software/analog_garage/ad_messages/install/ad_messages/lib/python3.12/site-packages/ad_messages'...
+[40.848s] Compiling '/home/mark/software/analog_garage/ad_messages/install/ad_messages/lib/python3.12/site-packages/ad_messages/__init__.py'...
+[40.848s] Listing '/home/mark/software/analog_garage/ad_messages/install/ad_messages/lib/python3.12/site-packages/ad_messages/msg'...
+[40.848s] Compiling '/home/mark/software/analog_garage/ad_messages/install/ad_messages/lib/python3.12/site-packages/ad_messages/msg/__init__.py'...
+[40.848s] Compiling '/home/mark/software/analog_garage/ad_messages/install/ad_messages/lib/python3.12/site-packages/ad_messages/msg/_e_stop.py'...
+[40.848s] Compiling '/home/mark/software/analog_garage/ad_messages/install/ad_messages/lib/python3.12/site-packages/ad_messages/msg/_proximity.py'...
+[40.848s] Compiling '/home/mark/software/analog_garage/ad_messages/install/ad_messages/lib/python3.12/site-packages/ad_messages/msg/_speed_control.py'...
+[40.875s] -- Installing: /home/mark/software/analog_garage/ad_messages/install/ad_messages/lib/python3.12/site-packages/ad_messages/ad_messages_s__rosidl_typesupport_fastrtps_c.so
+[40.875s] -- Set non-toolchain portion of runtime path of "/home/mark/software/analog_garage/ad_messages/install/ad_messages/lib/python3.12/site-packages/ad_messages/ad_messages_s__rosidl_typesupport_fastrtps_c.so" to ""
+[40.875s] -- Installing: /home/mark/software/analog_garage/ad_messages/install/ad_messages/lib/python3.12/site-packages/ad_messages/ad_messages_s__rosidl_typesupport_introspection_c.so
+[40.877s] -- Set non-toolchain portion of runtime path of "/home/mark/software/analog_garage/ad_messages/install/ad_messages/lib/python3.12/site-packages/ad_messages/ad_messages_s__rosidl_typesupport_introspection_c.so" to ""
+[40.877s] -- Installing: /home/mark/software/analog_garage/ad_messages/install/ad_messages/lib/python3.12/site-packages/ad_messages/ad_messages_s__rosidl_typesupport_c.so
+[40.882s] -- Set non-toolchain portion of runtime path of "/home/mark/software/analog_garage/ad_messages/install/ad_messages/lib/python3.12/site-packages/ad_messages/ad_messages_s__rosidl_typesupport_c.so" to ""
+[40.882s] -- Installing: /home/mark/software/analog_garage/ad_messages/install/ad_messages/lib/libad_messages__rosidl_generator_py.so
+[40.883s] -- Set non-toolchain portion of runtime path of "/home/mark/software/analog_garage/ad_messages/install/ad_messages/lib/libad_messages__rosidl_generator_py.so" to ""
+[40.883s] -- Installing: /home/mark/software/analog_garage/ad_messages/install/ad_messages/share/ad_messages/msg/Proximity.idl
+[40.892s] -- Up-to-date: /home/mark/software/analog_garage/ad_messages/install/ad_messages/share/ad_messages/msg/EStop.idl
+[40.892s] -- Installing: /home/mark/software/analog_garage/ad_messages/install/ad_messages/share/ad_messages/msg/SpeedControl.idl
+[40.892s] -- Installing: /home/mark/software/analog_garage/ad_messages/install/ad_messages/share/ad_messages/msg/Proximity.msg
+[40.892s] -- Up-to-date: /home/mark/software/analog_garage/ad_messages/install/ad_messages/share/ad_messages/msg/EStop.msg
+[40.895s] -- Installing: /home/mark/software/analog_garage/ad_messages/install/ad_messages/share/ad_messages/msg/SpeedControl.msg
+[40.895s] -- Up-to-date: /home/mark/software/analog_garage/ad_messages/install/ad_messages/share/ament_index/resource_index/package_run_dependencies/ad_messages
+[40.895s] -- Up-to-date: /home/mark/software/analog_garage/ad_messages/install/ad_messages/share/ament_index/resource_index/parent_prefix_path/ad_messages
+[40.895s] -- Up-to-date: /home/mark/software/analog_garage/ad_messages/install/ad_messages/share/ad_messages/environment/ament_prefix_path.sh
+[40.895s] -- Up-to-date: /home/mark/software/analog_garage/ad_messages/install/ad_messages/share/ad_messages/environment/ament_prefix_path.dsv
+[40.895s] -- Up-to-date: /home/mark/software/analog_garage/ad_messages/install/ad_messages/share/ad_messages/environment/path.sh
+[40.895s] -- Up-to-date: /home/mark/software/analog_garage/ad_messages/install/ad_messages/share/ad_messages/environment/path.dsv
+[40.895s] -- Up-to-date: /home/mark/software/analog_garage/ad_messages/install/ad_messages/share/ad_messages/local_setup.bash
+[40.895s] -- Up-to-date: /home/mark/software/analog_garage/ad_messages/install/ad_messages/share/ad_messages/local_setup.sh
+[40.896s] -- Up-to-date: /home/mark/software/analog_garage/ad_messages/install/ad_messages/share/ad_messages/local_setup.zsh
+[40.896s] -- Up-to-date: /home/mark/software/analog_garage/ad_messages/install/ad_messages/share/ad_messages/local_setup.dsv
+[40.896s] -- Installing: /home/mark/software/analog_garage/ad_messages/install/ad_messages/share/ad_messages/package.dsv
+[40.896s] -- Up-to-date: /home/mark/software/analog_garage/ad_messages/install/ad_messages/share/ament_index/resource_index/packages/ad_messages
+[40.910s] -- Up-to-date: /home/mark/software/analog_garage/ad_messages/install/ad_messages/share/ad_messages/cmake/export_ad_messages__rosidl_generator_cExport.cmake
+[40.910s] -- Up-to-date: /home/mark/software/analog_garage/ad_messages/install/ad_messages/share/ad_messages/cmake/export_ad_messages__rosidl_generator_cExport-noconfig.cmake
+[40.910s] -- Up-to-date: /home/mark/software/analog_garage/ad_messages/install/ad_messages/share/ad_messages/cmake/export_ad_messages__rosidl_typesupport_fastrtps_cExport.cmake
+[40.910s] -- Up-to-date: /home/mark/software/analog_garage/ad_messages/install/ad_messages/share/ad_messages/cmake/export_ad_messages__rosidl_typesupport_fastrtps_cExport-noconfig.cmake
+[40.910s] -- Up-to-date: /home/mark/software/analog_garage/ad_messages/install/ad_messages/share/ad_messages/cmake/export_ad_messages__rosidl_generator_cppExport.cmake
+[40.911s] -- Up-to-date: /home/mark/software/analog_garage/ad_messages/install/ad_messages/share/ad_messages/cmake/export_ad_messages__rosidl_typesupport_fastrtps_cppExport.cmake
+[40.911s] -- Up-to-date: /home/mark/software/analog_garage/ad_messages/install/ad_messages/share/ad_messages/cmake/export_ad_messages__rosidl_typesupport_fastrtps_cppExport-noconfig.cmake
+[40.913s] -- Up-to-date: /home/mark/software/analog_garage/ad_messages/install/ad_messages/share/ad_messages/cmake/ad_messages__rosidl_typesupport_introspection_cExport.cmake
+[40.913s] -- Up-to-date: /home/mark/software/analog_garage/ad_messages/install/ad_messages/share/ad_messages/cmake/ad_messages__rosidl_typesupport_introspection_cExport-noconfig.cmake
+[40.913s] -- Up-to-date: /home/mark/software/analog_garage/ad_messages/install/ad_messages/share/ad_messages/cmake/ad_messages__rosidl_typesupport_cExport.cmake
+[40.913s] -- Up-to-date: /home/mark/software/analog_garage/ad_messages/install/ad_messages/share/ad_messages/cmake/ad_messages__rosidl_typesupport_cExport-noconfig.cmake
+[40.913s] -- Up-to-date: /home/mark/software/analog_garage/ad_messages/install/ad_messages/share/ad_messages/cmake/ad_messages__rosidl_typesupport_introspection_cppExport.cmake
+[40.913s] -- Up-to-date: /home/mark/software/analog_garage/ad_messages/install/ad_messages/share/ad_messages/cmake/ad_messages__rosidl_typesupport_introspection_cppExport-noconfig.cmake
+[40.913s] -- Up-to-date: /home/mark/software/analog_garage/ad_messages/install/ad_messages/share/ad_messages/cmake/ad_messages__rosidl_typesupport_cppExport.cmake
+[40.913s] -- Up-to-date: /home/mark/software/analog_garage/ad_messages/install/ad_messages/share/ad_messages/cmake/ad_messages__rosidl_typesupport_cppExport-noconfig.cmake
+[40.917s] -- Up-to-date: /home/mark/software/analog_garage/ad_messages/install/ad_messages/share/ad_messages/cmake/export_ad_messages__rosidl_generator_pyExport.cmake
+[40.917s] -- Up-to-date: /home/mark/software/analog_garage/ad_messages/install/ad_messages/share/ad_messages/cmake/export_ad_messages__rosidl_generator_pyExport-noconfig.cmake
+[40.917s] -- Installing: /home/mark/software/analog_garage/ad_messages/install/ad_messages/share/ad_messages/cmake/rosidl_cmake-extras.cmake
+[40.917s] -- Up-to-date: /home/mark/software/analog_garage/ad_messages/install/ad_messages/share/ad_messages/cmake/ament_cmake_export_dependencies-extras.cmake
+[40.917s] -- Up-to-date: /home/mark/software/analog_garage/ad_messages/install/ad_messages/share/ad_messages/cmake/ament_cmake_export_include_directories-extras.cmake
+[40.917s] -- Up-to-date: /home/mark/software/analog_garage/ad_messages/install/ad_messages/share/ad_messages/cmake/ament_cmake_export_libraries-extras.cmake
+[40.921s] -- Up-to-date: /home/mark/software/analog_garage/ad_messages/install/ad_messages/share/ad_messages/cmake/ament_cmake_export_targets-extras.cmake
+[40.921s] -- Up-to-date: /home/mark/software/analog_garage/ad_messages/install/ad_messages/share/ad_messages/cmake/rosidl_cmake_export_typesupport_targets-extras.cmake
+[40.921s] -- Up-to-date: /home/mark/software/analog_garage/ad_messages/install/ad_messages/share/ad_messages/cmake/rosidl_cmake_export_typesupport_libraries-extras.cmake
+[40.921s] -- Up-to-date: /home/mark/software/analog_garage/ad_messages/install/ad_messages/share/ad_messages/cmake/ad_messagesConfig.cmake
+[40.921s] -- Up-to-date: /home/mark/software/analog_garage/ad_messages/install/ad_messages/share/ad_messages/cmake/ad_messagesConfig-version.cmake
+[40.921s] -- Up-to-date: /home/mark/software/analog_garage/ad_messages/install/ad_messages/share/ad_messages/package.xml
+[40.955s] Invoked command in '/home/mark/software/analog_garage/ad_messages/build/ad_messages' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/mark/software/analog_garage/ad_messages/build/ad_messages

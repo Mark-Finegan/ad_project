@@ -1,0 +1,120 @@
+[0.538s] DEBUG:colcon:Command line arguments: ['/usr/bin/colcon', 'build', '--packages-select', 'ad_messages']
+[0.538s] DEBUG:colcon:Parsed command line arguments: Namespace(log_base=None, log_level=None, verb_name='build', build_base='build', install_base='install', merge_install=False, symlink_install=False, test_result_base=None, continue_on_error=False, executor='parallel', parallel_workers=1, event_handlers=None, ignore_user_meta=False, metas=['./colcon.meta'], base_paths=['.'], packages_ignore=None, packages_ignore_regex=None, paths=None, packages_up_to=None, packages_up_to_regex=None, packages_above=None, packages_above_and_dependencies=None, packages_above_depth=None, packages_select_by_dep=None, packages_skip_by_dep=None, packages_skip_up_to=None, packages_select_build_failed=False, packages_skip_build_finished=False, packages_select_test_failures=False, packages_skip_test_passed=False, packages_select=['ad_messages'], packages_skip=None, packages_select_regex=None, packages_skip_regex=None, packages_start=None, packages_end=None, allow_overriding=[], cmake_args=None, cmake_target=None, cmake_target_skip_unavailable=False, cmake_clean_cache=False, cmake_clean_first=False, cmake_force_configure=False, ament_cmake_args=None, catkin_cmake_args=None, catkin_skip_building_tests=False, mixin_files=None, mixin=None, verb_parser=<colcon_mixin.mixin.mixin_argument.MixinArgumentDecorator object at 0x7f815e40fa40>, verb_extension=<colcon_core.verb.build.BuildVerb object at 0x7f815e58fd70>, main=<bound method BuildVerb.main of <colcon_core.verb.build.BuildVerb object at 0x7f815e58fd70>>, mixin_verb=('build',))
+[0.775s] Level 1:colcon.colcon_core.package_discovery:discover_packages(colcon_meta) check parameters
+[0.776s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) check parameters
+[0.777s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) check parameters
+[0.777s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) check parameters
+[0.777s] Level 1:colcon.colcon_core.package_discovery:discover_packages(colcon_meta) discover
+[0.778s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) discover
+[0.779s] INFO:colcon.colcon_core.package_discovery:Crawling recursively for packages in '/home/mark/software/analog_garage/ad_messages'
+[0.780s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['ignore', 'ignore_ament_install']
+[0.781s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ignore'
+[0.782s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ignore_ament_install'
+[0.782s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['colcon_pkg']
+[0.783s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'colcon_pkg'
+[0.784s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['colcon_meta']
+[0.785s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'colcon_meta'
+[0.785s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['ros']
+[0.785s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ros'
+[0.934s] DEBUG:colcon.colcon_core.package_identification:Package '.' with type 'ros.ament_cmake' and name 'ad_messages'
+[0.934s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) using defaults
+[0.934s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) discover
+[0.934s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) using defaults
+[0.934s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) discover
+[0.934s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) using defaults
+[0.978s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) check parameters
+[0.978s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) discover
+[0.989s] DEBUG:colcon.colcon_installed_package_information.package_discovery:Found 1 installed packages in /home/mark/software/analog_garage/ad_messages/install
+[0.994s] DEBUG:colcon.colcon_installed_package_information.package_discovery:Found 285 installed packages in /opt/ros/jazzy
+[1.003s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) using defaults
+[1.266s] Level 5:colcon.colcon_core.verb:set package 'ad_messages' build argument 'cmake_args' from command line to 'None'
+[1.266s] Level 5:colcon.colcon_core.verb:set package 'ad_messages' build argument 'cmake_target' from command line to 'None'
+[1.266s] Level 5:colcon.colcon_core.verb:set package 'ad_messages' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[1.266s] Level 5:colcon.colcon_core.verb:set package 'ad_messages' build argument 'cmake_clean_cache' from command line to 'False'
+[1.266s] Level 5:colcon.colcon_core.verb:set package 'ad_messages' build argument 'cmake_clean_first' from command line to 'False'
+[1.267s] Level 5:colcon.colcon_core.verb:set package 'ad_messages' build argument 'cmake_force_configure' from command line to 'False'
+[1.267s] Level 5:colcon.colcon_core.verb:set package 'ad_messages' build argument 'ament_cmake_args' from command line to 'None'
+[1.267s] Level 5:colcon.colcon_core.verb:set package 'ad_messages' build argument 'catkin_cmake_args' from command line to 'None'
+[1.267s] Level 5:colcon.colcon_core.verb:set package 'ad_messages' build argument 'catkin_skip_building_tests' from command line to 'False'
+[1.267s] DEBUG:colcon.colcon_core.verb:Building package 'ad_messages' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/mark/software/analog_garage/ad_messages/build/ad_messages', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/mark/software/analog_garage/ad_messages/install/ad_messages', 'merge_install': False, 'path': '/home/mark/software/analog_garage/ad_messages', 'symlink_install': False, 'test_result_base': None}
+[1.267s] INFO:colcon.colcon_core.executor:Executing jobs using 'parallel' executor
+[1.268s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:run_until_complete
+[1.271s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/mark/software/analog_garage/ad_messages' with build type 'ament_cmake'
+[1.271s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/mark/software/analog_garage/ad_messages'
+[1.286s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_core.shell.bat': Not used on non-Windows systems
+[1.286s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[1.286s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[1.319s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/mark/software/analog_garage/ad_messages/build/ad_messages': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/mark/software/analog_garage/ad_messages/build/ad_messages -- -j1 -l1
+[52.358s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/mark/software/analog_garage/ad_messages/build/ad_messages' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/mark/software/analog_garage/ad_messages/build/ad_messages -- -j1 -l1
+[52.379s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/mark/software/analog_garage/ad_messages/build/ad_messages': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/mark/software/analog_garage/ad_messages/build/ad_messages
+[52.895s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(ad_messages)
+[52.896s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/mark/software/analog_garage/ad_messages/build/ad_messages' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/mark/software/analog_garage/ad_messages/build/ad_messages
+[52.913s] Level 1:colcon.colcon_core.environment:checking '/home/mark/software/analog_garage/ad_messages/install/ad_messages' for CMake module files
+[52.917s] Level 1:colcon.colcon_core.environment:checking '/home/mark/software/analog_garage/ad_messages/install/ad_messages' for CMake config files
+[52.917s] Level 1:colcon.colcon_core.shell:create_environment_hook('ad_messages', 'cmake_prefix_path')
+[52.917s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/mark/software/analog_garage/ad_messages/install/ad_messages/share/ad_messages/hook/cmake_prefix_path.ps1'
+[52.925s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/mark/software/analog_garage/ad_messages/install/ad_messages/share/ad_messages/hook/cmake_prefix_path.dsv'
+[52.932s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/mark/software/analog_garage/ad_messages/install/ad_messages/share/ad_messages/hook/cmake_prefix_path.sh'
+[52.937s] Level 1:colcon.colcon_core.environment:checking '/home/mark/software/analog_garage/ad_messages/install/ad_messages/lib'
+[52.937s] Level 1:colcon.colcon_core.shell:create_environment_hook('ad_messages', 'ld_library_path_lib')
+[52.938s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/mark/software/analog_garage/ad_messages/install/ad_messages/share/ad_messages/hook/ld_library_path_lib.ps1'
+[52.938s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/mark/software/analog_garage/ad_messages/install/ad_messages/share/ad_messages/hook/ld_library_path_lib.dsv'
+[52.945s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/mark/software/analog_garage/ad_messages/install/ad_messages/share/ad_messages/hook/ld_library_path_lib.sh'
+[52.946s] Level 1:colcon.colcon_core.environment:checking '/home/mark/software/analog_garage/ad_messages/install/ad_messages/bin'
+[52.946s] Level 1:colcon.colcon_core.environment:checking '/home/mark/software/analog_garage/ad_messages/install/ad_messages/lib/pkgconfig/ad_messages.pc'
+[52.946s] Level 1:colcon.colcon_core.environment:checking '/home/mark/software/analog_garage/ad_messages/install/ad_messages/lib/python3.12/site-packages'
+[52.946s] Level 1:colcon.colcon_core.shell:create_environment_hook('ad_messages', 'pythonpath')
+[52.946s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/mark/software/analog_garage/ad_messages/install/ad_messages/share/ad_messages/hook/pythonpath.ps1'
+[52.953s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/mark/software/analog_garage/ad_messages/install/ad_messages/share/ad_messages/hook/pythonpath.dsv'
+[52.953s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/mark/software/analog_garage/ad_messages/install/ad_messages/share/ad_messages/hook/pythonpath.sh'
+[52.954s] Level 1:colcon.colcon_core.environment:checking '/home/mark/software/analog_garage/ad_messages/install/ad_messages/bin'
+[52.954s] INFO:colcon.colcon_core.shell:Creating package script '/home/mark/software/analog_garage/ad_messages/install/ad_messages/share/ad_messages/package.ps1'
+[52.961s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/mark/software/analog_garage/ad_messages/install/ad_messages/share/ad_messages/package.dsv'
+[52.964s] INFO:colcon.colcon_core.shell:Creating package script '/home/mark/software/analog_garage/ad_messages/install/ad_messages/share/ad_messages/package.sh'
+[52.967s] INFO:colcon.colcon_core.shell:Creating package script '/home/mark/software/analog_garage/ad_messages/install/ad_messages/share/ad_messages/package.bash'
+[52.969s] INFO:colcon.colcon_core.shell:Creating package script '/home/mark/software/analog_garage/ad_messages/install/ad_messages/share/ad_messages/package.zsh'
+[52.972s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/mark/software/analog_garage/ad_messages/install/ad_messages/share/colcon-core/packages/ad_messages)
+[52.973s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(ad_messages)
+[52.974s] Level 1:colcon.colcon_core.environment:checking '/home/mark/software/analog_garage/ad_messages/install/ad_messages' for CMake module files
+[52.974s] Level 1:colcon.colcon_core.environment:checking '/home/mark/software/analog_garage/ad_messages/install/ad_messages' for CMake config files
+[52.975s] Level 1:colcon.colcon_core.shell:create_environment_hook('ad_messages', 'cmake_prefix_path')
+[52.976s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/mark/software/analog_garage/ad_messages/install/ad_messages/share/ad_messages/hook/cmake_prefix_path.ps1'
+[52.976s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/mark/software/analog_garage/ad_messages/install/ad_messages/share/ad_messages/hook/cmake_prefix_path.dsv'
+[52.978s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/mark/software/analog_garage/ad_messages/install/ad_messages/share/ad_messages/hook/cmake_prefix_path.sh'
+[52.980s] Level 1:colcon.colcon_core.environment:checking '/home/mark/software/analog_garage/ad_messages/install/ad_messages/lib'
+[52.980s] Level 1:colcon.colcon_core.shell:create_environment_hook('ad_messages', 'ld_library_path_lib')
+[52.980s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/mark/software/analog_garage/ad_messages/install/ad_messages/share/ad_messages/hook/ld_library_path_lib.ps1'
+[52.985s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/mark/software/analog_garage/ad_messages/install/ad_messages/share/ad_messages/hook/ld_library_path_lib.dsv'
+[52.985s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/mark/software/analog_garage/ad_messages/install/ad_messages/share/ad_messages/hook/ld_library_path_lib.sh'
+[52.986s] Level 1:colcon.colcon_core.environment:checking '/home/mark/software/analog_garage/ad_messages/install/ad_messages/bin'
+[52.986s] Level 1:colcon.colcon_core.environment:checking '/home/mark/software/analog_garage/ad_messages/install/ad_messages/lib/pkgconfig/ad_messages.pc'
+[52.987s] Level 1:colcon.colcon_core.environment:checking '/home/mark/software/analog_garage/ad_messages/install/ad_messages/lib/python3.12/site-packages'
+[52.987s] Level 1:colcon.colcon_core.shell:create_environment_hook('ad_messages', 'pythonpath')
+[52.987s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/mark/software/analog_garage/ad_messages/install/ad_messages/share/ad_messages/hook/pythonpath.ps1'
+[52.987s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/mark/software/analog_garage/ad_messages/install/ad_messages/share/ad_messages/hook/pythonpath.dsv'
+[52.989s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/mark/software/analog_garage/ad_messages/install/ad_messages/share/ad_messages/hook/pythonpath.sh'
+[52.991s] Level 1:colcon.colcon_core.environment:checking '/home/mark/software/analog_garage/ad_messages/install/ad_messages/bin'
+[52.991s] INFO:colcon.colcon_core.shell:Creating package script '/home/mark/software/analog_garage/ad_messages/install/ad_messages/share/ad_messages/package.ps1'
+[52.991s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/mark/software/analog_garage/ad_messages/install/ad_messages/share/ad_messages/package.dsv'
+[52.995s] INFO:colcon.colcon_core.shell:Creating package script '/home/mark/software/analog_garage/ad_messages/install/ad_messages/share/ad_messages/package.sh'
+[52.996s] INFO:colcon.colcon_core.shell:Creating package script '/home/mark/software/analog_garage/ad_messages/install/ad_messages/share/ad_messages/package.bash'
+[52.997s] INFO:colcon.colcon_core.shell:Creating package script '/home/mark/software/analog_garage/ad_messages/install/ad_messages/share/ad_messages/package.zsh'
+[52.997s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/mark/software/analog_garage/ad_messages/install/ad_messages/share/colcon-core/packages/ad_messages)
+[53.001s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:closing loop
+[53.001s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:loop closed
+[53.001s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:run_until_complete finished with '0'
+[53.001s] DEBUG:colcon.colcon_core.event_reactor:joining thread
+[53.083s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_notification.desktop_notification.terminal_notifier': Not used on non-Darwin systems
+[53.091s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_notification.desktop_notification.win32': Not used on non-Windows systems
+[53.091s] INFO:colcon.colcon_notification.desktop_notification:Sending desktop notification using 'notify2'
+[53.226s] DEBUG:colcon.colcon_core.event_reactor:joined thread
+[53.227s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/mark/software/analog_garage/ad_messages/install/local_setup.ps1'
+[53.235s] INFO:colcon.colcon_core.shell:Creating prefix util module '/home/mark/software/analog_garage/ad_messages/install/_local_setup_util_ps1.py'
+[53.244s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/mark/software/analog_garage/ad_messages/install/setup.ps1'
+[53.249s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/mark/software/analog_garage/ad_messages/install/local_setup.sh'
+[53.254s] INFO:colcon.colcon_core.shell:Creating prefix util module '/home/mark/software/analog_garage/ad_messages/install/_local_setup_util_sh.py'
+[53.254s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/mark/software/analog_garage/ad_messages/install/setup.sh'
+[53.260s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/mark/software/analog_garage/ad_messages/install/local_setup.bash'
+[53.267s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/mark/software/analog_garage/ad_messages/install/setup.bash'
+[53.268s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/mark/software/analog_garage/ad_messages/install/local_setup.zsh'
+[53.278s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/mark/software/analog_garage/ad_messages/install/setup.zsh'

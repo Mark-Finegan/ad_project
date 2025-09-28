@@ -1,0 +1,551 @@
+[0.000000] (-) TimerEvent: {}
+[0.001845] (ad_messages) JobQueued: {'identifier': 'ad_messages', 'dependencies': OrderedDict()}
+[0.001884] (ad_messages) JobStarted: {'identifier': 'ad_messages'}
+[0.014300] (ad_messages) JobProgress: {'identifier': 'ad_messages', 'progress': 'cmake'}
+[0.017976] (ad_messages) JobProgress: {'identifier': 'ad_messages', 'progress': 'build'}
+[0.018554] (ad_messages) Command: {'cmd': ['/usr/bin/cmake', '--build', '/home/mark/software/analog_garage/ad_messages/build/ad_messages', '--', '-j1', '-l1'], 'cwd': '/home/mark/software/analog_garage/ad_messages/build/ad_messages', 'env': OrderedDict({'LESSOPEN': '| /usr/bin/lesspipe %s', 'USER': 'mark', 'XDG_SESSION_TYPE': 'wayland', 'CLUTTER_DISABLE_MIPMAPPED_TEXT': '1', 'SHLVL': '1', 'LD_LIBRARY_PATH': '/home/mark/software/analog_garage/ad_messages/install/ad_messages/lib:/opt/ros/jazzy/opt/rviz_ogre_vendor/lib:/opt/ros/jazzy/lib/x86_64-linux-gnu:/opt/ros/jazzy/opt/gz_math_vendor/lib:/opt/ros/jazzy/opt/gz_utils_vendor/lib:/opt/ros/jazzy/opt/gz_cmake_vendor/lib:/opt/ros/jazzy/lib', 'HOME': '/home/mark', 'OLDPWD': '/home/mark/software/analog_garage/ad_messages/msg', 'DESKTOP_SESSION': 'ubuntu', 'ROS_PYTHON_VERSION': '3', 'GNOME_SHELL_SESSION_MODE': 'ubuntu', 'GTK_MODULES': 'gail:atk-bridge', 'SYSTEMD_EXEC_PID': '1853', 'GSM_SKIP_SSH_AGENT_WORKAROUND': 'true', 'DBUS_SESSION_BUS_ADDRESS': 'unix:path=/run/user/1000/bus', 'COLORTERM': 'truecolor', 'DEBUGINFOD_URLS': 'https://debuginfod.ubuntu.com', 'IM_CONFIG_PHASE': '1', 'WAYLAND_DISPLAY': 'wayland-0', 'COLCON_PREFIX_PATH': '/home/mark/software/analog_garage/ad_messages/install', 'ROS_DISTRO': 'jazzy', 'LOGNAME': 'mark', '_': '/usr/bin/colcon', 'ROS_VERSION': '2', 'MEMORY_PRESSURE_WATCH': '/sys/fs/cgroup/user.slice/user-1000.slice/user@1000.service/session.slice/org.gnome.Shell@wayland.service/memory.pressure', 'XDG_SESSION_CLASS': 'user', 'USERNAME': 'mark', 'TERM': 'xterm-256color', 'GNOME_DESKTOP_SESSION_ID': 'this-is-deprecated', 'PATH': '/opt/ros/jazzy/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin', 'SESSION_MANAGER': 'local/Ubuntu:@/tmp/.ICE-unix/1823,unix/Ubuntu:/tmp/.ICE-unix/1823', 'XDG_MENU_PREFIX': 'gnome-', 'GNOME_TERMINAL_SCREEN': '/org/gnome/Terminal/screen/bf128c11_93bf_4ab1_b611_d86189d848f1', 'GNOME_SETUP_DISPLAY': ':1', 'XDG_RUNTIME_DIR': '/run/user/1000', 'DISPLAY': ':0', 'LANG': 'en_US.UTF-8', 'XDG_CURRENT_DESKTOP': 'ubuntu:GNOME', 'XMODIFIERS': '@im=ibus', 'XDG_SESSION_DESKTOP': 'ubuntu', 'XAUTHORITY': '/run/user/1000/.mutter-Xwaylandauth.89FPC3', 'LS_COLORS': 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=00:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.avif=01;35:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:*~=00;90:*#=00;90:*.bak=00;90:*.crdownload=00;90:*.dpkg-dist=00;90:*.dpkg-new=00;90:*.dpkg-old=00;90:*.dpkg-tmp=00;90:*.old=00;90:*.orig=00;90:*.part=00;90:*.rej=00;90:*.rpmnew=00;90:*.rpmorig=00;90:*.rpmsave=00;90:*.swp=00;90:*.tmp=00;90:*.ucf-dist=00;90:*.ucf-new=00;90:*.ucf-old=00;90:', 'GNOME_TERMINAL_SERVICE': ':1.135', 'SSH_AUTH_SOCK': '/run/user/1000/keyring/ssh', 'AMENT_PREFIX_PATH': '/home/mark/software/analog_garage/ad_messages/install/ad_messages:/opt/ros/jazzy', 'SHELL': '/bin/bash', 'QT_ACCESSIBILITY': '1', 'GDMSESSION': 'ubuntu', 'LESSCLOSE': '/usr/bin/lesspipe %s %s', 'ROS_AUTOMATIC_DISCOVERY_RANGE': 'SUBNET', 'QT_IM_MODULE': 'ibus', 'PWD': '/home/mark/software/analog_garage/ad_messages/build/ad_messages', 'XDG_CONFIG_DIRS': '/etc/xdg/xdg-ubuntu:/etc/xdg', 'XDG_DATA_DIRS': '/usr/share/ubuntu:/usr/share/gnome:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop', 'PYTHONPATH': '/home/mark/software/analog_garage/ad_messages/install/ad_messages/lib/python3.12/site-packages:/opt/ros/jazzy/lib/python3.12/site-packages', 'COLCON': '1', 'MEMORY_PRESSURE_WRITE': 'c29tZSAyMDAwMDAgMjAwMDAwMAA=', 'VTE_VERSION': '7600', 'CMAKE_PREFIX_PATH': '/home/mark/software/analog_garage/ad_messages/install/ad_messages:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/opt/ros/jazzy'}), 'shell': False}
+[0.091175] (ad_messages) StdoutLine: {'line': b'-- Found ament_cmake: 2.5.4 (/opt/ros/jazzy/share/ament_cmake/cmake)\n'}
+[0.100479] (-) TimerEvent: {}
+[0.201412] (-) TimerEvent: {}
+[0.303201] (-) TimerEvent: {}
+[0.323359] (ad_messages) StdoutLine: {'line': b'-- Found std_msgs: 5.3.6 (/opt/ros/jazzy/share/std_msgs/cmake)\n'}
+[0.366486] (ad_messages) StdoutLine: {'line': b'-- Found rosidl_generator_c: 4.6.6 (/opt/ros/jazzy/share/rosidl_generator_c/cmake)\n'}
+[0.377144] (ad_messages) StdoutLine: {'line': b'-- Found rosidl_generator_cpp: 4.6.6 (/opt/ros/jazzy/share/rosidl_generator_cpp/cmake)\n'}
+[0.388027] (ad_messages) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c\n'}
+[0.400568] (ad_messages) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp\n'}
+[0.405601] (-) TimerEvent: {}
+[0.449987] (ad_messages) StdoutLine: {'line': b'-- Found rosidl_default_generators: 1.6.0 (/opt/ros/jazzy/share/rosidl_default_generators/cmake)\n'}
+[0.459903] (ad_messages) StdoutLine: {'line': b'-- Found rosidl_adapter: 4.6.6 (/opt/ros/jazzy/share/rosidl_adapter/cmake)\n'}
+[0.506040] (-) TimerEvent: {}
+[0.610240] (-) TimerEvent: {}
+[0.710722] (-) TimerEvent: {}
+[0.811840] (-) TimerEvent: {}
+[0.880871] (ad_messages) StdoutLine: {'line': b'-- Found ament_cmake_ros: 0.12.0 (/opt/ros/jazzy/share/ament_cmake_ros/cmake)\n'}
+[0.911994] (-) TimerEvent: {}
+[1.015945] (-) TimerEvent: {}
+[1.116374] (-) TimerEvent: {}
+[1.200847] (ad_messages) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c\n'}
+[1.216911] (-) TimerEvent: {}
+[1.308742] (ad_messages) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp\n'}
+[1.313377] (ad_messages) StdoutLine: {'line': b'-- Found python_cmake_module: 0.11.1 (/opt/ros/jazzy/share/python_cmake_module/cmake)\n'}
+[1.317994] (-) TimerEvent: {}
+[1.419050] (-) TimerEvent: {}
+[1.523374] (-) TimerEvent: {}
+[1.624556] (-) TimerEvent: {}
+[1.726071] (-) TimerEvent: {}
+[1.745133] (ad_messages) StdoutLine: {'line': b'-- Found Python3: /usr/bin/python3 (found version "3.12.3") found components: Interpreter Development NumPy Development.Module Development.Embed \n'}
+[1.808196] (ad_messages) StdoutLine: {'line': b'-- Configuring done (1.7s)\n'}
+[1.826169] (-) TimerEvent: {}
+[1.929781] (-) TimerEvent: {}
+[1.996235] (ad_messages) StdoutLine: {'line': b'-- Generating done (0.2s)\n'}
+[2.025376] (ad_messages) StdoutLine: {'line': b'-- Build files have been written to: /home/mark/software/analog_garage/ad_messages/build/ad_messages\n'}
+[2.030527] (-) TimerEvent: {}
+[2.087541] (ad_messages) StdoutLine: {'line': b'[  2%] \x1b[34m\x1b[1mGenerating type hashes for ROS interfaces\x1b[0m\n'}
+[2.130926] (-) TimerEvent: {}
+[2.233351] (-) TimerEvent: {}
+[2.336538] (-) TimerEvent: {}
+[2.438292] (-) TimerEvent: {}
+[2.517219] (ad_messages) StdoutLine: {'line': b'[  2%] Built target ad_messages__rosidl_generator_type_description\n'}
+[2.539049] (-) TimerEvent: {}
+[2.562903] (ad_messages) StdoutLine: {'line': b'[  4%] \x1b[34m\x1b[1mGenerating C++ code for ROS interfaces\x1b[0m\n'}
+[2.640346] (-) TimerEvent: {}
+[2.744888] (-) TimerEvent: {}
+[2.847384] (-) TimerEvent: {}
+[2.949548] (-) TimerEvent: {}
+[3.050147] (-) TimerEvent: {}
+[3.062594] (ad_messages) StdoutLine: {'line': b'[  4%] Built target ad_messages__cpp\n'}
+[3.091202] (ad_messages) StdoutLine: {'line': b'[  6%] \x1b[34m\x1b[1mGenerating C code for ROS interfaces\x1b[0m\n'}
+[3.150683] (-) TimerEvent: {}
+[3.253239] (-) TimerEvent: {}
+[3.353559] (-) TimerEvent: {}
+[3.455556] (-) TimerEvent: {}
+[3.558055] (-) TimerEvent: {}
+[3.661311] (-) TimerEvent: {}
+[3.764854] (-) TimerEvent: {}
+[3.865242] (-) TimerEvent: {}
+[3.965654] (-) TimerEvent: {}
+[4.073864] (-) TimerEvent: {}
+[4.092041] (ad_messages) StdoutLine: {'line': b'[  9%] \x1b[32mBuilding C object CMakeFiles/ad_messages__rosidl_generator_c.dir/rosidl_generator_c/ad_messages/msg/detail/proximity__description.c.o\x1b[0m\n'}
+[4.175102] (-) TimerEvent: {}
+[4.268181] (ad_messages) StdoutLine: {'line': b'[ 11%] \x1b[32mBuilding C object CMakeFiles/ad_messages__rosidl_generator_c.dir/rosidl_generator_c/ad_messages/msg/detail/proximity__functions.c.o\x1b[0m\n'}
+[4.280467] (-) TimerEvent: {}
+[4.381338] (-) TimerEvent: {}
+[4.433225] (ad_messages) StdoutLine: {'line': b'[ 13%] \x1b[32mBuilding C object CMakeFiles/ad_messages__rosidl_generator_c.dir/rosidl_generator_c/ad_messages/msg/detail/proximity__type_support.c.o\x1b[0m\n'}
+[4.483146] (-) TimerEvent: {}
+[4.501425] (ad_messages) StdoutLine: {'line': b'[ 15%] \x1b[32mBuilding C object CMakeFiles/ad_messages__rosidl_generator_c.dir/rosidl_generator_c/ad_messages/msg/detail/e_stop__description.c.o\x1b[0m\n'}
+[4.585644] (-) TimerEvent: {}
+[4.645180] (ad_messages) StdoutLine: {'line': b'[ 18%] \x1b[32mBuilding C object CMakeFiles/ad_messages__rosidl_generator_c.dir/rosidl_generator_c/ad_messages/msg/detail/e_stop__functions.c.o\x1b[0m\n'}
+[4.685827] (-) TimerEvent: {}
+[4.780065] (ad_messages) StdoutLine: {'line': b'[ 20%] \x1b[32mBuilding C object CMakeFiles/ad_messages__rosidl_generator_c.dir/rosidl_generator_c/ad_messages/msg/detail/e_stop__type_support.c.o\x1b[0m\n'}
+[4.786110] (-) TimerEvent: {}
+[4.888719] (ad_messages) StdoutLine: {'line': b'[ 22%] \x1b[32m\x1b[1mLinking C shared library libad_messages__rosidl_generator_c.so\x1b[0m\n'}
+[4.889078] (-) TimerEvent: {}
+[4.990008] (-) TimerEvent: {}
+[5.024230] (ad_messages) StdoutLine: {'line': b'[ 22%] Built target ad_messages__rosidl_generator_c\n'}
+[5.069941] (ad_messages) StdoutLine: {'line': b'[ 25%] \x1b[34m\x1b[1mGenerating C++ type support dispatch for ROS interfaces\x1b[0m\n'}
+[5.090986] (-) TimerEvent: {}
+[5.198070] (-) TimerEvent: {}
+[5.298931] (-) TimerEvent: {}
+[5.400833] (-) TimerEvent: {}
+[5.502621] (-) TimerEvent: {}
+[5.608601] (-) TimerEvent: {}
+[5.709238] (-) TimerEvent: {}
+[5.811158] (-) TimerEvent: {}
+[5.914282] (ad_messages) StdoutLine: {'line': b'[ 27%] \x1b[32mBuilding CXX object CMakeFiles/ad_messages__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/ad_messages/msg/proximity__type_support.cpp.o\x1b[0m\n'}
+[5.914503] (-) TimerEvent: {}
+[6.014810] (-) TimerEvent: {}
+[6.118676] (-) TimerEvent: {}
+[6.219047] (-) TimerEvent: {}
+[6.325482] (-) TimerEvent: {}
+[6.425969] (-) TimerEvent: {}
+[6.529589] (-) TimerEvent: {}
+[6.632223] (-) TimerEvent: {}
+[6.736483] (-) TimerEvent: {}
+[6.837512] (-) TimerEvent: {}
+[6.941293] (-) TimerEvent: {}
+[7.041854] (-) TimerEvent: {}
+[7.056315] (ad_messages) StdoutLine: {'line': b'[ 29%] \x1b[32mBuilding CXX object CMakeFiles/ad_messages__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/ad_messages/msg/e_stop__type_support.cpp.o\x1b[0m\n'}
+[7.142613] (-) TimerEvent: {}
+[7.244841] (-) TimerEvent: {}
+[7.345826] (-) TimerEvent: {}
+[7.448771] (-) TimerEvent: {}
+[7.554966] (-) TimerEvent: {}
+[7.655565] (-) TimerEvent: {}
+[7.761345] (-) TimerEvent: {}
+[7.861935] (-) TimerEvent: {}
+[7.966269] (-) TimerEvent: {}
+[8.070804] (-) TimerEvent: {}
+[8.178020] (-) TimerEvent: {}
+[8.283580] (-) TimerEvent: {}
+[8.388001] (-) TimerEvent: {}
+[8.488450] (-) TimerEvent: {}
+[8.570871] (ad_messages) StdoutLine: {'line': b'[ 31%] \x1b[32m\x1b[1mLinking CXX shared library libad_messages__rosidl_typesupport_cpp.so\x1b[0m\n'}
+[8.588858] (-) TimerEvent: {}
+[8.691195] (-) TimerEvent: {}
+[8.746569] (ad_messages) StdoutLine: {'line': b'[ 31%] Built target ad_messages__rosidl_typesupport_cpp\n'}
+[8.792731] (-) TimerEvent: {}
+[8.801612] (ad_messages) StdoutLine: {'line': b'[ 34%] \x1b[34m\x1b[1mGenerating C type support for eProsima Fast-RTPS\x1b[0m\n'}
+[8.893537] (-) TimerEvent: {}
+[8.994629] (-) TimerEvent: {}
+[9.096950] (-) TimerEvent: {}
+[9.197400] (-) TimerEvent: {}
+[9.299862] (-) TimerEvent: {}
+[9.400332] (-) TimerEvent: {}
+[9.503200] (-) TimerEvent: {}
+[9.607396] (-) TimerEvent: {}
+[9.710137] (-) TimerEvent: {}
+[9.813983] (-) TimerEvent: {}
+[9.863111] (ad_messages) StdoutLine: {'line': b'[ 36%] \x1b[32mBuilding CXX object CMakeFiles/ad_messages__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/ad_messages/msg/detail/proximity__type_support_c.cpp.o\x1b[0m\n'}
+[9.916154] (-) TimerEvent: {}
+[10.019350] (-) TimerEvent: {}
+[10.120158] (-) TimerEvent: {}
+[10.225918] (-) TimerEvent: {}
+[10.326510] (-) TimerEvent: {}
+[10.429355] (-) TimerEvent: {}
+[10.533395] (-) TimerEvent: {}
+[10.636753] (-) TimerEvent: {}
+[10.737336] (-) TimerEvent: {}
+[10.839696] (-) TimerEvent: {}
+[10.942128] (-) TimerEvent: {}
+[11.042676] (-) TimerEvent: {}
+[11.147193] (-) TimerEvent: {}
+[11.251667] (-) TimerEvent: {}
+[11.354155] (-) TimerEvent: {}
+[11.462356] (-) TimerEvent: {}
+[11.564180] (-) TimerEvent: {}
+[11.606865] (ad_messages) StdoutLine: {'line': b'[ 38%] \x1b[32mBuilding CXX object CMakeFiles/ad_messages__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/ad_messages/msg/detail/e_stop__type_support_c.cpp.o\x1b[0m\n'}
+[11.664656] (-) TimerEvent: {}
+[11.767077] (-) TimerEvent: {}
+[11.869612] (-) TimerEvent: {}
+[11.972030] (-) TimerEvent: {}
+[12.076533] (-) TimerEvent: {}
+[12.180778] (-) TimerEvent: {}
+[12.282718] (-) TimerEvent: {}
+[12.386942] (-) TimerEvent: {}
+[12.487411] (-) TimerEvent: {}
+[12.589842] (-) TimerEvent: {}
+[12.690405] (-) TimerEvent: {}
+[12.793455] (-) TimerEvent: {}
+[12.895220] (-) TimerEvent: {}
+[12.999716] (-) TimerEvent: {}
+[13.102186] (-) TimerEvent: {}
+[13.180656] (ad_messages) StdoutLine: {'line': b'[ 40%] \x1b[32m\x1b[1mLinking CXX shared library libad_messages__rosidl_typesupport_fastrtps_c.so\x1b[0m\n'}
+[13.202706] (-) TimerEvent: {}
+[13.303926] (-) TimerEvent: {}
+[13.384607] (ad_messages) StdoutLine: {'line': b'[ 40%] Built target ad_messages__rosidl_typesupport_fastrtps_c\n'}
+[13.406686] (-) TimerEvent: {}
+[13.412781] (ad_messages) StdoutLine: {'line': b'[ 43%] \x1b[34m\x1b[1mGenerating C++ type support for eProsima Fast-RTPS\x1b[0m\n'}
+[13.507096] (-) TimerEvent: {}
+[13.609333] (-) TimerEvent: {}
+[13.711942] (-) TimerEvent: {}
+[13.814676] (-) TimerEvent: {}
+[13.916461] (-) TimerEvent: {}
+[14.018759] (-) TimerEvent: {}
+[14.120690] (-) TimerEvent: {}
+[14.224136] (-) TimerEvent: {}
+[14.329547] (-) TimerEvent: {}
+[14.429218] (ad_messages) StdoutLine: {'line': b'[ 45%] \x1b[32mBuilding CXX object CMakeFiles/ad_messages__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/ad_messages/msg/detail/dds_fastrtps/proximity__type_support.cpp.o\x1b[0m\n'}
+[14.430395] (-) TimerEvent: {}
+[14.531085] (-) TimerEvent: {}
+[14.633637] (-) TimerEvent: {}
+[14.736867] (-) TimerEvent: {}
+[14.837355] (-) TimerEvent: {}
+[14.939572] (-) TimerEvent: {}
+[15.043990] (-) TimerEvent: {}
+[15.144469] (-) TimerEvent: {}
+[15.246833] (-) TimerEvent: {}
+[15.351161] (-) TimerEvent: {}
+[15.453623] (-) TimerEvent: {}
+[15.554350] (-) TimerEvent: {}
+[15.656833] (-) TimerEvent: {}
+[15.759376] (-) TimerEvent: {}
+[15.859820] (-) TimerEvent: {}
+[15.962350] (-) TimerEvent: {}
+[16.059706] (ad_messages) StdoutLine: {'line': b'[ 47%] \x1b[32mBuilding CXX object CMakeFiles/ad_messages__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/ad_messages/msg/detail/dds_fastrtps/e_stop__type_support.cpp.o\x1b[0m\n'}
+[16.064797] (-) TimerEvent: {}
+[16.165173] (-) TimerEvent: {}
+[16.267670] (-) TimerEvent: {}
+[16.370096] (-) TimerEvent: {}
+[16.472690] (-) TimerEvent: {}
+[16.577082] (-) TimerEvent: {}
+[16.677512] (-) TimerEvent: {}
+[16.780291] (-) TimerEvent: {}
+[16.882531] (-) TimerEvent: {}
+[16.987069] (-) TimerEvent: {}
+[17.089583] (-) TimerEvent: {}
+[17.193984] (-) TimerEvent: {}
+[17.294532] (-) TimerEvent: {}
+[17.396847] (-) TimerEvent: {}
+[17.499167] (-) TimerEvent: {}
+[17.602188] (-) TimerEvent: {}
+[17.694851] (ad_messages) StdoutLine: {'line': b'[ 50%] \x1b[32m\x1b[1mLinking CXX shared library libad_messages__rosidl_typesupport_fastrtps_cpp.so\x1b[0m\n'}
+[17.704675] (-) TimerEvent: {}
+[17.805119] (-) TimerEvent: {}
+[17.847603] (ad_messages) StdoutLine: {'line': b'[ 50%] Built target ad_messages__rosidl_typesupport_fastrtps_cpp\n'}
+[17.896009] (ad_messages) StdoutLine: {'line': b'[ 52%] \x1b[34m\x1b[1mGenerating C introspection for ROS interfaces\x1b[0m\n'}
+[17.910068] (-) TimerEvent: {}
+[18.011825] (-) TimerEvent: {}
+[18.116391] (-) TimerEvent: {}
+[18.216820] (-) TimerEvent: {}
+[18.319280] (-) TimerEvent: {}
+[18.423893] (-) TimerEvent: {}
+[18.527200] (-) TimerEvent: {}
+[18.630761] (-) TimerEvent: {}
+[18.733395] (-) TimerEvent: {}
+[18.835448] (-) TimerEvent: {}
+[18.837579] (ad_messages) StdoutLine: {'line': b'[ 54%] \x1b[32mBuilding C object CMakeFiles/ad_messages__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/ad_messages/msg/detail/proximity__type_support.c.o\x1b[0m\n'}
+[18.937860] (-) TimerEvent: {}
+[18.968034] (ad_messages) StdoutLine: {'line': b'[ 56%] \x1b[32mBuilding C object CMakeFiles/ad_messages__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/ad_messages/msg/detail/e_stop__type_support.c.o\x1b[0m\n'}
+[19.038316] (-) TimerEvent: {}
+[19.109986] (ad_messages) StdoutLine: {'line': b'[ 59%] \x1b[32m\x1b[1mLinking C shared library libad_messages__rosidl_typesupport_introspection_c.so\x1b[0m\n'}
+[19.138785] (-) TimerEvent: {}
+[19.214873] (ad_messages) StdoutLine: {'line': b'[ 59%] Built target ad_messages__rosidl_typesupport_introspection_c\n'}
+[19.241063] (-) TimerEvent: {}
+[19.253937] (ad_messages) StdoutLine: {'line': b'[ 61%] \x1b[34m\x1b[1mGenerating C type support dispatch for ROS interfaces\x1b[0m\n'}
+[19.343461] (-) TimerEvent: {}
+[19.445882] (-) TimerEvent: {}
+[19.548031] (-) TimerEvent: {}
+[19.650794] (-) TimerEvent: {}
+[19.754013] (-) TimerEvent: {}
+[19.854626] (-) TimerEvent: {}
+[19.956740] (-) TimerEvent: {}
+[20.057141] (ad_messages) StdoutLine: {'line': b'[ 63%] \x1b[32mBuilding CXX object CMakeFiles/ad_messages__rosidl_typesupport_c.dir/rosidl_typesupport_c/ad_messages/msg/proximity__type_support.cpp.o\x1b[0m\n'}
+[20.057332] (-) TimerEvent: {}
+[20.161651] (-) TimerEvent: {}
+[20.222137] (ad_messages) StdoutLine: {'line': b'[ 65%] \x1b[32mBuilding CXX object CMakeFiles/ad_messages__rosidl_typesupport_c.dir/rosidl_typesupport_c/ad_messages/msg/e_stop__type_support.cpp.o\x1b[0m\n'}
+[20.264095] (-) TimerEvent: {}
+[20.333987] (ad_messages) StdoutLine: {'line': b'[ 68%] \x1b[32m\x1b[1mLinking CXX shared library libad_messages__rosidl_typesupport_c.so\x1b[0m\n'}
+[20.366591] (-) TimerEvent: {}
+[20.448963] (ad_messages) StdoutLine: {'line': b'[ 68%] Built target ad_messages__rosidl_typesupport_c\n'}
+[20.469034] (-) TimerEvent: {}
+[20.477079] (ad_messages) StdoutLine: {'line': b'[ 70%] \x1b[34m\x1b[1mGenerating C++ introspection for ROS interfaces\x1b[0m\n'}
+[20.569151] (-) TimerEvent: {}
+[20.673619] (-) TimerEvent: {}
+[20.774126] (-) TimerEvent: {}
+[20.876535] (-) TimerEvent: {}
+[20.977906] (-) TimerEvent: {}
+[21.080400] (-) TimerEvent: {}
+[21.184562] (-) TimerEvent: {}
+[21.286843] (-) TimerEvent: {}
+[21.389553] (-) TimerEvent: {}
+[21.391600] (ad_messages) StdoutLine: {'line': b'[ 72%] \x1b[32mBuilding CXX object CMakeFiles/ad_messages__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/ad_messages/msg/detail/proximity__type_support.cpp.o\x1b[0m\n'}
+[21.490010] (-) TimerEvent: {}
+[21.594460] (-) TimerEvent: {}
+[21.696631] (-) TimerEvent: {}
+[21.801201] (-) TimerEvent: {}
+[21.903613] (-) TimerEvent: {}
+[22.004045] (-) TimerEvent: {}
+[22.106535] (-) TimerEvent: {}
+[22.207235] (-) TimerEvent: {}
+[22.311574] (-) TimerEvent: {}
+[22.415710] (-) TimerEvent: {}
+[22.507112] (ad_messages) StdoutLine: {'line': b'[ 75%] \x1b[32mBuilding CXX object CMakeFiles/ad_messages__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/ad_messages/msg/detail/e_stop__type_support.cpp.o\x1b[0m\n'}
+[22.516160] (-) TimerEvent: {}
+[22.618633] (-) TimerEvent: {}
+[22.721202] (-) TimerEvent: {}
+[22.821606] (-) TimerEvent: {}
+[22.924062] (-) TimerEvent: {}
+[23.026568] (-) TimerEvent: {}
+[23.129042] (-) TimerEvent: {}
+[23.229511] (-) TimerEvent: {}
+[23.331998] (-) TimerEvent: {}
+[23.436557] (-) TimerEvent: {}
+[23.539398] (-) TimerEvent: {}
+[23.642186] (-) TimerEvent: {}
+[23.645809] (ad_messages) StdoutLine: {'line': b'[ 77%] \x1b[32m\x1b[1mLinking CXX shared library libad_messages__rosidl_typesupport_introspection_cpp.so\x1b[0m\n'}
+[23.742662] (-) TimerEvent: {}
+[23.847067] (-) TimerEvent: {}
+[23.918260] (ad_messages) StdoutLine: {'line': b'[ 77%] Built target ad_messages__rosidl_typesupport_introspection_cpp\n'}
+[23.949134] (-) TimerEvent: {}
+[23.982901] (ad_messages) StdoutLine: {'line': b'[ 77%] Built target ad_messages\n'}
+[24.050124] (-) TimerEvent: {}
+[24.106963] (ad_messages) StdoutLine: {'line': b'[ 77%] Built target ament_cmake_python_copy_ad_messages\n'}
+[24.152497] (-) TimerEvent: {}
+[24.254965] (-) TimerEvent: {}
+[24.355409] (-) TimerEvent: {}
+[24.457917] (-) TimerEvent: {}
+[24.560677] (-) TimerEvent: {}
+[24.661135] (-) TimerEvent: {}
+[24.765563] (-) TimerEvent: {}
+[24.834436] (ad_messages) StdoutLine: {'line': b'running egg_info\n'}
+[24.866525] (-) TimerEvent: {}
+[24.886922] (ad_messages) StdoutLine: {'line': b'writing ad_messages.egg-info/PKG-INFO\n'}
+[24.892764] (ad_messages) StdoutLine: {'line': b'writing dependency_links to ad_messages.egg-info/dependency_links.txt\n'}
+[24.893300] (ad_messages) StdoutLine: {'line': b'writing top-level names to ad_messages.egg-info/top_level.txt\n'}
+[24.966956] (-) TimerEvent: {}
+[25.071495] (-) TimerEvent: {}
+[25.089671] (ad_messages) StdoutLine: {'line': b"reading manifest file 'ad_messages.egg-info/SOURCES.txt'\n"}
+[25.093553] (ad_messages) StdoutLine: {'line': b"writing manifest file 'ad_messages.egg-info/SOURCES.txt'\n"}
+[25.171918] (-) TimerEvent: {}
+[25.220658] (ad_messages) StdoutLine: {'line': b'[ 77%] Built target ament_cmake_python_build_ad_messages_egg\n'}
+[25.272991] (-) TimerEvent: {}
+[25.304682] (ad_messages) StdoutLine: {'line': b'[ 79%] \x1b[34m\x1b[1mGenerating Python code for ROS interfaces\x1b[0m\n'}
+[25.376578] (-) TimerEvent: {}
+[25.476859] (-) TimerEvent: {}
+[25.583511] (-) TimerEvent: {}
+[25.683942] (-) TimerEvent: {}
+[25.790903] (-) TimerEvent: {}
+[25.891402] (-) TimerEvent: {}
+[26.000657] (-) TimerEvent: {}
+[26.101308] (-) TimerEvent: {}
+[26.203075] (-) TimerEvent: {}
+[26.305820] (-) TimerEvent: {}
+[26.406130] (-) TimerEvent: {}
+[26.506491] (-) TimerEvent: {}
+[26.608363] (-) TimerEvent: {}
+[26.711022] (-) TimerEvent: {}
+[26.788083] (ad_messages) StdoutLine: {'line': b'[ 79%] Built target ad_messages__py\n'}
+[26.812450] (-) TimerEvent: {}
+[26.880241] (ad_messages) StdoutLine: {'line': b'[ 81%] \x1b[32mBuilding C object CMakeFiles/ad_messages__rosidl_generator_py.dir/rosidl_generator_py/ad_messages/msg/_proximity_s.c.o\x1b[0m\n'}
+[26.912967] (-) TimerEvent: {}
+[27.015748] (-) TimerEvent: {}
+[27.121107] (-) TimerEvent: {}
+[27.230016] (-) TimerEvent: {}
+[27.331220] (-) TimerEvent: {}
+[27.434722] (-) TimerEvent: {}
+[27.536497] (-) TimerEvent: {}
+[27.638696] (-) TimerEvent: {}
+[27.745379] (-) TimerEvent: {}
+[27.746826] (ad_messages) StdoutLine: {'line': b'[ 84%] \x1b[32mBuilding C object CMakeFiles/ad_messages__rosidl_generator_py.dir/rosidl_generator_py/ad_messages/msg/_e_stop_s.c.o\x1b[0m\n'}
+[27.845546] (-) TimerEvent: {}
+[27.948773] (-) TimerEvent: {}
+[28.050072] (-) TimerEvent: {}
+[28.152658] (-) TimerEvent: {}
+[28.164768] (ad_messages) StdoutLine: {'line': b'[ 86%] \x1b[32m\x1b[1mLinking C shared library libad_messages__rosidl_generator_py.so\x1b[0m\n'}
+[28.252903] (-) TimerEvent: {}
+[28.348644] (ad_messages) StdoutLine: {'line': b'[ 86%] Built target ad_messages__rosidl_generator_py\n'}
+[28.356398] (-) TimerEvent: {}
+[28.436815] (ad_messages) StdoutLine: {'line': b'[ 88%] \x1b[32mBuilding C object CMakeFiles/ad_messages_s__rosidl_typesupport_fastrtps_c.dir/rosidl_generator_py/ad_messages/_ad_messages_s.ep.rosidl_typesupport_fastrtps_c.c.o\x1b[0m\n'}
+[28.457156] (-) TimerEvent: {}
+[28.560831] (-) TimerEvent: {}
+[28.663852] (-) TimerEvent: {}
+[28.765825] (-) TimerEvent: {}
+[28.771304] (ad_messages) StdoutLine: {'line': b'[ 90%] \x1b[32m\x1b[1mLinking C shared module rosidl_generator_py/ad_messages/ad_messages_s__rosidl_typesupport_fastrtps_c.so\x1b[0m\n'}
+[28.863556] (ad_messages) StdoutLine: {'line': b'[ 90%] Built target ad_messages_s__rosidl_typesupport_fastrtps_c\n'}
+[28.866200] (-) TimerEvent: {}
+[28.958840] (ad_messages) StdoutLine: {'line': b'[ 93%] \x1b[32mBuilding C object CMakeFiles/ad_messages_s__rosidl_typesupport_introspection_c.dir/rosidl_generator_py/ad_messages/_ad_messages_s.ep.rosidl_typesupport_introspection_c.c.o\x1b[0m\n'}
+[28.968025] (-) TimerEvent: {}
+[29.068882] (-) TimerEvent: {}
+[29.173171] (-) TimerEvent: {}
+[29.274098] (-) TimerEvent: {}
+[29.366194] (ad_messages) StdoutLine: {'line': b'[ 95%] \x1b[32m\x1b[1mLinking C shared module rosidl_generator_py/ad_messages/ad_messages_s__rosidl_typesupport_introspection_c.so\x1b[0m\n'}
+[29.374653] (-) TimerEvent: {}
+[29.472864] (ad_messages) StdoutLine: {'line': b'[ 95%] Built target ad_messages_s__rosidl_typesupport_introspection_c\n'}
+[29.476659] (-) TimerEvent: {}
+[29.549030] (ad_messages) StdoutLine: {'line': b'[ 97%] \x1b[32mBuilding C object CMakeFiles/ad_messages_s__rosidl_typesupport_c.dir/rosidl_generator_py/ad_messages/_ad_messages_s.ep.rosidl_typesupport_c.c.o\x1b[0m\n'}
+[29.578836] (-) TimerEvent: {}
+[29.680954] (-) TimerEvent: {}
+[29.783598] (-) TimerEvent: {}
+[29.873446] (ad_messages) StdoutLine: {'line': b'[100%] \x1b[32m\x1b[1mLinking C shared module rosidl_generator_py/ad_messages/ad_messages_s__rosidl_typesupport_c.so\x1b[0m\n'}
+[29.887221] (-) TimerEvent: {}
+[29.964838] (ad_messages) StdoutLine: {'line': b'[100%] Built target ad_messages_s__rosidl_typesupport_c\n'}
+[29.987911] (-) TimerEvent: {}
+[29.993896] (ad_messages) CommandEnded: {'returncode': 0}
+[29.994226] (ad_messages) JobProgress: {'identifier': 'ad_messages', 'progress': 'install'}
+[30.032822] (ad_messages) Command: {'cmd': ['/usr/bin/cmake', '--install', '/home/mark/software/analog_garage/ad_messages/build/ad_messages'], 'cwd': '/home/mark/software/analog_garage/ad_messages/build/ad_messages', 'env': OrderedDict({'LESSOPEN': '| /usr/bin/lesspipe %s', 'USER': 'mark', 'XDG_SESSION_TYPE': 'wayland', 'CLUTTER_DISABLE_MIPMAPPED_TEXT': '1', 'SHLVL': '1', 'LD_LIBRARY_PATH': '/home/mark/software/analog_garage/ad_messages/install/ad_messages/lib:/opt/ros/jazzy/opt/rviz_ogre_vendor/lib:/opt/ros/jazzy/lib/x86_64-linux-gnu:/opt/ros/jazzy/opt/gz_math_vendor/lib:/opt/ros/jazzy/opt/gz_utils_vendor/lib:/opt/ros/jazzy/opt/gz_cmake_vendor/lib:/opt/ros/jazzy/lib', 'HOME': '/home/mark', 'OLDPWD': '/home/mark/software/analog_garage/ad_messages/msg', 'DESKTOP_SESSION': 'ubuntu', 'ROS_PYTHON_VERSION': '3', 'GNOME_SHELL_SESSION_MODE': 'ubuntu', 'GTK_MODULES': 'gail:atk-bridge', 'SYSTEMD_EXEC_PID': '1853', 'GSM_SKIP_SSH_AGENT_WORKAROUND': 'true', 'DBUS_SESSION_BUS_ADDRESS': 'unix:path=/run/user/1000/bus', 'COLORTERM': 'truecolor', 'DEBUGINFOD_URLS': 'https://debuginfod.ubuntu.com', 'IM_CONFIG_PHASE': '1', 'WAYLAND_DISPLAY': 'wayland-0', 'COLCON_PREFIX_PATH': '/home/mark/software/analog_garage/ad_messages/install', 'ROS_DISTRO': 'jazzy', 'LOGNAME': 'mark', '_': '/usr/bin/colcon', 'ROS_VERSION': '2', 'MEMORY_PRESSURE_WATCH': '/sys/fs/cgroup/user.slice/user-1000.slice/user@1000.service/session.slice/org.gnome.Shell@wayland.service/memory.pressure', 'XDG_SESSION_CLASS': 'user', 'USERNAME': 'mark', 'TERM': 'xterm-256color', 'GNOME_DESKTOP_SESSION_ID': 'this-is-deprecated', 'PATH': '/opt/ros/jazzy/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin', 'SESSION_MANAGER': 'local/Ubuntu:@/tmp/.ICE-unix/1823,unix/Ubuntu:/tmp/.ICE-unix/1823', 'XDG_MENU_PREFIX': 'gnome-', 'GNOME_TERMINAL_SCREEN': '/org/gnome/Terminal/screen/bf128c11_93bf_4ab1_b611_d86189d848f1', 'GNOME_SETUP_DISPLAY': ':1', 'XDG_RUNTIME_DIR': '/run/user/1000', 'DISPLAY': ':0', 'LANG': 'en_US.UTF-8', 'XDG_CURRENT_DESKTOP': 'ubuntu:GNOME', 'XMODIFIERS': '@im=ibus', 'XDG_SESSION_DESKTOP': 'ubuntu', 'XAUTHORITY': '/run/user/1000/.mutter-Xwaylandauth.89FPC3', 'LS_COLORS': 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=00:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.avif=01;35:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:*~=00;90:*#=00;90:*.bak=00;90:*.crdownload=00;90:*.dpkg-dist=00;90:*.dpkg-new=00;90:*.dpkg-old=00;90:*.dpkg-tmp=00;90:*.old=00;90:*.orig=00;90:*.part=00;90:*.rej=00;90:*.rpmnew=00;90:*.rpmorig=00;90:*.rpmsave=00;90:*.swp=00;90:*.tmp=00;90:*.ucf-dist=00;90:*.ucf-new=00;90:*.ucf-old=00;90:', 'GNOME_TERMINAL_SERVICE': ':1.135', 'SSH_AUTH_SOCK': '/run/user/1000/keyring/ssh', 'AMENT_PREFIX_PATH': '/home/mark/software/analog_garage/ad_messages/install/ad_messages:/opt/ros/jazzy', 'SHELL': '/bin/bash', 'QT_ACCESSIBILITY': '1', 'GDMSESSION': 'ubuntu', 'LESSCLOSE': '/usr/bin/lesspipe %s %s', 'ROS_AUTOMATIC_DISCOVERY_RANGE': 'SUBNET', 'QT_IM_MODULE': 'ibus', 'PWD': '/home/mark/software/analog_garage/ad_messages/build/ad_messages', 'XDG_CONFIG_DIRS': '/etc/xdg/xdg-ubuntu:/etc/xdg', 'XDG_DATA_DIRS': '/usr/share/ubuntu:/usr/share/gnome:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop', 'PYTHONPATH': '/home/mark/software/analog_garage/ad_messages/install/ad_messages/lib/python3.12/site-packages:/opt/ros/jazzy/lib/python3.12/site-packages', 'COLCON': '1', 'MEMORY_PRESSURE_WRITE': 'c29tZSAyMDAwMDAgMjAwMDAwMAA=', 'VTE_VERSION': '7600', 'CMAKE_PREFIX_PATH': '/home/mark/software/analog_garage/ad_messages/install/ad_messages:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/opt/ros/jazzy'}), 'shell': False}
+[30.076139] (ad_messages) StdoutLine: {'line': b'-- Install configuration: ""\n'}
+[30.076322] (ad_messages) StdoutLine: {'line': b'-- Installing: /home/mark/software/analog_garage/ad_messages/install/ad_messages/share/ament_index/resource_index/rosidl_interfaces/ad_messages\n'}
+[30.076397] (ad_messages) StdoutLine: {'line': b'-- Installing: /home/mark/software/analog_garage/ad_messages/install/ad_messages/share/ad_messages/msg/Proximity.json\n'}
+[30.076457] (ad_messages) StdoutLine: {'line': b'-- Installing: /home/mark/software/analog_garage/ad_messages/install/ad_messages/share/ad_messages/msg/EStop.json\n'}
+[30.076514] (ad_messages) StdoutLine: {'line': b'-- Up-to-date: /home/mark/software/analog_garage/ad_messages/install/ad_messages/include/ad_messages/ad_messages\n'}
+[30.076570] (ad_messages) StdoutLine: {'line': b'-- Up-to-date: /home/mark/software/analog_garage/ad_messages/install/ad_messages/include/ad_messages/ad_messages/msg\n'}
+[30.076626] (ad_messages) StdoutLine: {'line': b'-- Installing: /home/mark/software/analog_garage/ad_messages/install/ad_messages/include/ad_messages/ad_messages/msg/proximity.h\n'}
+[30.077594] (ad_messages) StdoutLine: {'line': b'-- Up-to-date: /home/mark/software/analog_garage/ad_messages/install/ad_messages/include/ad_messages/ad_messages/msg/detail\n'}
+[30.077687] (ad_messages) StdoutLine: {'line': b'-- Installing: /home/mark/software/analog_garage/ad_messages/install/ad_messages/include/ad_messages/ad_messages/msg/detail/e_stop__type_support.c\n'}
+[30.077751] (ad_messages) StdoutLine: {'line': b'-- Installing: /home/mark/software/analog_garage/ad_messages/install/ad_messages/include/ad_messages/ad_messages/msg/detail/proximity__functions.h\n'}
+[30.077809] (ad_messages) StdoutLine: {'line': b'-- Installing: /home/mark/software/analog_garage/ad_messages/install/ad_messages/include/ad_messages/ad_messages/msg/detail/e_stop__struct.h\n'}
+[30.077866] (ad_messages) StdoutLine: {'line': b'-- Installing: /home/mark/software/analog_garage/ad_messages/install/ad_messages/include/ad_messages/ad_messages/msg/detail/proximity__description.c\n'}
+[30.077922] (ad_messages) StdoutLine: {'line': b'-- Installing: /home/mark/software/analog_garage/ad_messages/install/ad_messages/include/ad_messages/ad_messages/msg/detail/proximity__type_support.c\n'}
+[30.077989] (ad_messages) StdoutLine: {'line': b'-- Installing: /home/mark/software/analog_garage/ad_messages/install/ad_messages/include/ad_messages/ad_messages/msg/detail/e_stop__functions.h\n'}
+[30.078042] (ad_messages) StdoutLine: {'line': b'-- Installing: /home/mark/software/analog_garage/ad_messages/install/ad_messages/include/ad_messages/ad_messages/msg/detail/proximity__type_support.h\n'}
+[30.082222] (ad_messages) StdoutLine: {'line': b'-- Installing: /home/mark/software/analog_garage/ad_messages/install/ad_messages/include/ad_messages/ad_messages/msg/detail/e_stop__description.c\n'}
+[30.087051] (ad_messages) StdoutLine: {'line': b'-- Installing: /home/mark/software/analog_garage/ad_messages/install/ad_messages/include/ad_messages/ad_messages/msg/detail/e_stop__functions.c\n'}
+[30.087246] (ad_messages) StdoutLine: {'line': b'-- Installing: /home/mark/software/analog_garage/ad_messages/install/ad_messages/include/ad_messages/ad_messages/msg/detail/proximity__functions.c\n'}
+[30.087332] (ad_messages) StdoutLine: {'line': b'-- Installing: /home/mark/software/analog_garage/ad_messages/install/ad_messages/include/ad_messages/ad_messages/msg/detail/e_stop__type_support.h\n'}
+[30.087398] (ad_messages) StdoutLine: {'line': b'-- Installing: /home/mark/software/analog_garage/ad_messages/install/ad_messages/include/ad_messages/ad_messages/msg/detail/proximity__struct.h\n'}
+[30.087470] (ad_messages) StdoutLine: {'line': b'-- Installing: /home/mark/software/analog_garage/ad_messages/install/ad_messages/include/ad_messages/ad_messages/msg/e_stop.h\n'}
+[30.087526] (ad_messages) StdoutLine: {'line': b'-- Up-to-date: /home/mark/software/analog_garage/ad_messages/install/ad_messages/include/ad_messages/ad_messages/msg/rosidl_generator_c__visibility_control.h\n'}
+[30.091761] (-) TimerEvent: {}
+[30.092116] (ad_messages) StdoutLine: {'line': b'-- Up-to-date: /home/mark/software/analog_garage/ad_messages/install/ad_messages/share/ad_messages/environment/library_path.sh\n'}
+[30.092441] (ad_messages) StdoutLine: {'line': b'-- Up-to-date: /home/mark/software/analog_garage/ad_messages/install/ad_messages/share/ad_messages/environment/library_path.dsv\n'}
+[30.092537] (ad_messages) StdoutLine: {'line': b'-- Installing: /home/mark/software/analog_garage/ad_messages/install/ad_messages/lib/libad_messages__rosidl_generator_c.so\n'}
+[30.093497] (ad_messages) StdoutLine: {'line': b'-- Set non-toolchain portion of runtime path of "/home/mark/software/analog_garage/ad_messages/install/ad_messages/lib/libad_messages__rosidl_generator_c.so" to ""\n'}
+[30.093611] (ad_messages) StdoutLine: {'line': b'-- Up-to-date: /home/mark/software/analog_garage/ad_messages/install/ad_messages/include/ad_messages/ad_messages\n'}
+[30.093679] (ad_messages) StdoutLine: {'line': b'-- Up-to-date: /home/mark/software/analog_garage/ad_messages/install/ad_messages/include/ad_messages/ad_messages/msg\n'}
+[30.093742] (ad_messages) StdoutLine: {'line': b'-- Up-to-date: /home/mark/software/analog_garage/ad_messages/install/ad_messages/include/ad_messages/ad_messages/msg/rosidl_typesupport_fastrtps_c__visibility_control.h\n'}
+[30.093804] (ad_messages) StdoutLine: {'line': b'-- Up-to-date: /home/mark/software/analog_garage/ad_messages/install/ad_messages/include/ad_messages/ad_messages/msg/detail\n'}
+[30.093865] (ad_messages) StdoutLine: {'line': b'-- Installing: /home/mark/software/analog_garage/ad_messages/install/ad_messages/include/ad_messages/ad_messages/msg/detail/e_stop__rosidl_typesupport_fastrtps_c.h\n'}
+[30.093940] (ad_messages) StdoutLine: {'line': b'-- Installing: /home/mark/software/analog_garage/ad_messages/install/ad_messages/include/ad_messages/ad_messages/msg/detail/proximity__rosidl_typesupport_fastrtps_c.h\n'}
+[30.096285] (ad_messages) StdoutLine: {'line': b'-- Installing: /home/mark/software/analog_garage/ad_messages/install/ad_messages/lib/libad_messages__rosidl_typesupport_fastrtps_c.so\n'}
+[30.096450] (ad_messages) StdoutLine: {'line': b'-- Set non-toolchain portion of runtime path of "/home/mark/software/analog_garage/ad_messages/install/ad_messages/lib/libad_messages__rosidl_typesupport_fastrtps_c.so" to ""\n'}
+[30.096652] (ad_messages) StdoutLine: {'line': b'-- Up-to-date: /home/mark/software/analog_garage/ad_messages/install/ad_messages/include/ad_messages/ad_messages\n'}
+[30.097150] (ad_messages) StdoutLine: {'line': b'-- Up-to-date: /home/mark/software/analog_garage/ad_messages/install/ad_messages/include/ad_messages/ad_messages/msg\n'}
+[30.097248] (ad_messages) StdoutLine: {'line': b'-- Installing: /home/mark/software/analog_garage/ad_messages/install/ad_messages/include/ad_messages/ad_messages/msg/rosidl_generator_cpp__visibility_control.hpp\n'}
+[30.097315] (ad_messages) StdoutLine: {'line': b'-- Installing: /home/mark/software/analog_garage/ad_messages/install/ad_messages/include/ad_messages/ad_messages/msg/proximity.hpp\n'}
+[30.097377] (ad_messages) StdoutLine: {'line': b'-- Up-to-date: /home/mark/software/analog_garage/ad_messages/install/ad_messages/include/ad_messages/ad_messages/msg/detail\n'}
+[30.098803] (ad_messages) StdoutLine: {'line': b'-- Installing: /home/mark/software/analog_garage/ad_messages/install/ad_messages/include/ad_messages/ad_messages/msg/detail/e_stop__type_support.hpp\n'}
+[30.099284] (ad_messages) StdoutLine: {'line': b'-- Installing: /home/mark/software/analog_garage/ad_messages/install/ad_messages/include/ad_messages/ad_messages/msg/detail/proximity__traits.hpp\n'}
+[30.099423] (ad_messages) StdoutLine: {'line': b'-- Installing: /home/mark/software/analog_garage/ad_messages/install/ad_messages/include/ad_messages/ad_messages/msg/detail/e_stop__builder.hpp\n'}
+[30.100343] (ad_messages) StdoutLine: {'line': b'-- Installing: /home/mark/software/analog_garage/ad_messages/install/ad_messages/include/ad_messages/ad_messages/msg/detail/proximity__type_support.hpp\n'}
+[30.100717] (ad_messages) StdoutLine: {'line': b'-- Installing: /home/mark/software/analog_garage/ad_messages/install/ad_messages/include/ad_messages/ad_messages/msg/detail/proximity__struct.hpp\n'}
+[30.107568] (ad_messages) StdoutLine: {'line': b'-- Installing: /home/mark/software/analog_garage/ad_messages/install/ad_messages/include/ad_messages/ad_messages/msg/detail/proximity__builder.hpp\n'}
+[30.107783] (ad_messages) StdoutLine: {'line': b'-- Installing: /home/mark/software/analog_garage/ad_messages/install/ad_messages/include/ad_messages/ad_messages/msg/detail/e_stop__struct.hpp\n'}
+[30.107856] (ad_messages) StdoutLine: {'line': b'-- Installing: /home/mark/software/analog_garage/ad_messages/install/ad_messages/include/ad_messages/ad_messages/msg/detail/e_stop__traits.hpp\n'}
+[30.107919] (ad_messages) StdoutLine: {'line': b'-- Installing: /home/mark/software/analog_garage/ad_messages/install/ad_messages/include/ad_messages/ad_messages/msg/e_stop.hpp\n'}
+[30.107980] (ad_messages) StdoutLine: {'line': b'-- Up-to-date: /home/mark/software/analog_garage/ad_messages/install/ad_messages/include/ad_messages/ad_messages\n'}
+[30.108040] (ad_messages) StdoutLine: {'line': b'-- Up-to-date: /home/mark/software/analog_garage/ad_messages/install/ad_messages/include/ad_messages/ad_messages/msg\n'}
+[30.108100] (ad_messages) StdoutLine: {'line': b'-- Up-to-date: /home/mark/software/analog_garage/ad_messages/install/ad_messages/include/ad_messages/ad_messages/msg/rosidl_typesupport_fastrtps_cpp__visibility_control.h\n'}
+[30.108161] (ad_messages) StdoutLine: {'line': b'-- Up-to-date: /home/mark/software/analog_garage/ad_messages/install/ad_messages/include/ad_messages/ad_messages/msg/detail\n'}
+[30.108221] (ad_messages) StdoutLine: {'line': b'-- Installing: /home/mark/software/analog_garage/ad_messages/install/ad_messages/include/ad_messages/ad_messages/msg/detail/proximity__rosidl_typesupport_fastrtps_cpp.hpp\n'}
+[30.108438] (ad_messages) StdoutLine: {'line': b'-- Up-to-date: /home/mark/software/analog_garage/ad_messages/install/ad_messages/include/ad_messages/ad_messages/msg/detail/dds_fastrtps\n'}
+[30.108504] (ad_messages) StdoutLine: {'line': b'-- Installing: /home/mark/software/analog_garage/ad_messages/install/ad_messages/include/ad_messages/ad_messages/msg/detail/e_stop__rosidl_typesupport_fastrtps_cpp.hpp\n'}
+[30.117601] (ad_messages) StdoutLine: {'line': b'-- Installing: /home/mark/software/analog_garage/ad_messages/install/ad_messages/lib/libad_messages__rosidl_typesupport_fastrtps_cpp.so\n'}
+[30.117786] (ad_messages) StdoutLine: {'line': b'-- Set non-toolchain portion of runtime path of "/home/mark/software/analog_garage/ad_messages/install/ad_messages/lib/libad_messages__rosidl_typesupport_fastrtps_cpp.so" to ""\n'}
+[30.117855] (ad_messages) StdoutLine: {'line': b'-- Up-to-date: /home/mark/software/analog_garage/ad_messages/install/ad_messages/include/ad_messages/ad_messages\n'}
+[30.117919] (ad_messages) StdoutLine: {'line': b'-- Up-to-date: /home/mark/software/analog_garage/ad_messages/install/ad_messages/include/ad_messages/ad_messages/msg\n'}
+[30.117979] (ad_messages) StdoutLine: {'line': b'-- Up-to-date: /home/mark/software/analog_garage/ad_messages/install/ad_messages/include/ad_messages/ad_messages/msg/rosidl_typesupport_introspection_c__visibility_control.h\n'}
+[30.118050] (ad_messages) StdoutLine: {'line': b'-- Up-to-date: /home/mark/software/analog_garage/ad_messages/install/ad_messages/include/ad_messages/ad_messages/msg/detail\n'}
+[30.118109] (ad_messages) StdoutLine: {'line': b'-- Installing: /home/mark/software/analog_garage/ad_messages/install/ad_messages/include/ad_messages/ad_messages/msg/detail/e_stop__type_support.c\n'}
+[30.118167] (ad_messages) StdoutLine: {'line': b'-- Installing: /home/mark/software/analog_garage/ad_messages/install/ad_messages/include/ad_messages/ad_messages/msg/detail/proximity__type_support.c\n'}
+[30.118225] (ad_messages) StdoutLine: {'line': b'-- Installing: /home/mark/software/analog_garage/ad_messages/install/ad_messages/include/ad_messages/ad_messages/msg/detail/e_stop__rosidl_typesupport_introspection_c.h\n'}
+[30.118284] (ad_messages) StdoutLine: {'line': b'-- Installing: /home/mark/software/analog_garage/ad_messages/install/ad_messages/include/ad_messages/ad_messages/msg/detail/proximity__rosidl_typesupport_introspection_c.h\n'}
+[30.124444] (ad_messages) StdoutLine: {'line': b'-- Installing: /home/mark/software/analog_garage/ad_messages/install/ad_messages/lib/libad_messages__rosidl_typesupport_introspection_c.so\n'}
+[30.124612] (ad_messages) StdoutLine: {'line': b'-- Set non-toolchain portion of runtime path of "/home/mark/software/analog_garage/ad_messages/install/ad_messages/lib/libad_messages__rosidl_typesupport_introspection_c.so" to ""\n'}
+[30.124679] (ad_messages) StdoutLine: {'line': b'-- Installing: /home/mark/software/analog_garage/ad_messages/install/ad_messages/lib/libad_messages__rosidl_typesupport_c.so\n'}
+[30.124742] (ad_messages) StdoutLine: {'line': b'-- Set non-toolchain portion of runtime path of "/home/mark/software/analog_garage/ad_messages/install/ad_messages/lib/libad_messages__rosidl_typesupport_c.so" to ""\n'}
+[30.124805] (ad_messages) StdoutLine: {'line': b'-- Up-to-date: /home/mark/software/analog_garage/ad_messages/install/ad_messages/include/ad_messages/ad_messages\n'}
+[30.127677] (ad_messages) StdoutLine: {'line': b'-- Up-to-date: /home/mark/software/analog_garage/ad_messages/install/ad_messages/include/ad_messages/ad_messages/msg\n'}
+[30.127823] (ad_messages) StdoutLine: {'line': b'-- Up-to-date: /home/mark/software/analog_garage/ad_messages/install/ad_messages/include/ad_messages/ad_messages/msg/detail\n'}
+[30.127889] (ad_messages) StdoutLine: {'line': b'-- Installing: /home/mark/software/analog_garage/ad_messages/install/ad_messages/include/ad_messages/ad_messages/msg/detail/proximity__type_support.cpp\n'}
+[30.127952] (ad_messages) StdoutLine: {'line': b'-- Installing: /home/mark/software/analog_garage/ad_messages/install/ad_messages/include/ad_messages/ad_messages/msg/detail/e_stop__type_support.cpp\n'}
+[30.128012] (ad_messages) StdoutLine: {'line': b'-- Installing: /home/mark/software/analog_garage/ad_messages/install/ad_messages/include/ad_messages/ad_messages/msg/detail/e_stop__rosidl_typesupport_introspection_cpp.hpp\n'}
+[30.128071] (ad_messages) StdoutLine: {'line': b'-- Installing: /home/mark/software/analog_garage/ad_messages/install/ad_messages/include/ad_messages/ad_messages/msg/detail/proximity__rosidl_typesupport_introspection_cpp.hpp\n'}
+[30.128129] (ad_messages) StdoutLine: {'line': b'-- Installing: /home/mark/software/analog_garage/ad_messages/install/ad_messages/lib/libad_messages__rosidl_typesupport_introspection_cpp.so\n'}
+[30.142585] (ad_messages) StdoutLine: {'line': b'-- Set non-toolchain portion of runtime path of "/home/mark/software/analog_garage/ad_messages/install/ad_messages/lib/libad_messages__rosidl_typesupport_introspection_cpp.so" to ""\n'}
+[30.142887] (ad_messages) StdoutLine: {'line': b'-- Installing: /home/mark/software/analog_garage/ad_messages/install/ad_messages/lib/libad_messages__rosidl_typesupport_cpp.so\n'}
+[30.143001] (ad_messages) StdoutLine: {'line': b'-- Set non-toolchain portion of runtime path of "/home/mark/software/analog_garage/ad_messages/install/ad_messages/lib/libad_messages__rosidl_typesupport_cpp.so" to ""\n'}
+[30.143093] (ad_messages) StdoutLine: {'line': b'-- Up-to-date: /home/mark/software/analog_garage/ad_messages/install/ad_messages/share/ad_messages/environment/pythonpath.sh\n'}
+[30.143178] (ad_messages) StdoutLine: {'line': b'-- Up-to-date: /home/mark/software/analog_garage/ad_messages/install/ad_messages/share/ad_messages/environment/pythonpath.dsv\n'}
+[30.143266] (ad_messages) StdoutLine: {'line': b'-- Up-to-date: /home/mark/software/analog_garage/ad_messages/install/ad_messages/lib/python3.12/site-packages/ad_messages-0.0.0-py3.12.egg-info\n'}
+[30.143387] (ad_messages) StdoutLine: {'line': b'-- Installing: /home/mark/software/analog_garage/ad_messages/install/ad_messages/lib/python3.12/site-packages/ad_messages-0.0.0-py3.12.egg-info/PKG-INFO\n'}
+[30.143475] (ad_messages) StdoutLine: {'line': b'-- Installing: /home/mark/software/analog_garage/ad_messages/install/ad_messages/lib/python3.12/site-packages/ad_messages-0.0.0-py3.12.egg-info/top_level.txt\n'}
+[30.143578] (ad_messages) StdoutLine: {'line': b'-- Installing: /home/mark/software/analog_garage/ad_messages/install/ad_messages/lib/python3.12/site-packages/ad_messages-0.0.0-py3.12.egg-info/dependency_links.txt\n'}
+[30.143659] (ad_messages) StdoutLine: {'line': b'-- Installing: /home/mark/software/analog_garage/ad_messages/install/ad_messages/lib/python3.12/site-packages/ad_messages-0.0.0-py3.12.egg-info/SOURCES.txt\n'}
+[30.143750] (ad_messages) StdoutLine: {'line': b'-- Up-to-date: /home/mark/software/analog_garage/ad_messages/install/ad_messages/lib/python3.12/site-packages/ad_messages\n'}
+[30.143835] (ad_messages) StdoutLine: {'line': b'-- Installing: /home/mark/software/analog_garage/ad_messages/install/ad_messages/lib/python3.12/site-packages/ad_messages/_ad_messages_s.ep.rosidl_typesupport_fastrtps_c.c\n'}
+[30.143921] (ad_messages) StdoutLine: {'line': b'-- Installing: /home/mark/software/analog_garage/ad_messages/install/ad_messages/lib/python3.12/site-packages/ad_messages/ad_messages_s__rosidl_typesupport_c.so\n'}
+[30.144014] (ad_messages) StdoutLine: {'line': b'-- Installing: /home/mark/software/analog_garage/ad_messages/install/ad_messages/lib/python3.12/site-packages/ad_messages/_ad_messages_s.ep.rosidl_typesupport_c.c\n'}
+[30.144109] (ad_messages) StdoutLine: {'line': b'-- Up-to-date: /home/mark/software/analog_garage/ad_messages/install/ad_messages/lib/python3.12/site-packages/ad_messages/msg\n'}
+[30.155638] (ad_messages) StdoutLine: {'line': b'-- Installing: /home/mark/software/analog_garage/ad_messages/install/ad_messages/lib/python3.12/site-packages/ad_messages/msg/_e_stop.py\n'}
+[30.155830] (ad_messages) StdoutLine: {'line': b'-- Installing: /home/mark/software/analog_garage/ad_messages/install/ad_messages/lib/python3.12/site-packages/ad_messages/msg/_e_stop_s.c\n'}
+[30.155893] (ad_messages) StdoutLine: {'line': b'-- Installing: /home/mark/software/analog_garage/ad_messages/install/ad_messages/lib/python3.12/site-packages/ad_messages/msg/_proximity.py\n'}
+[30.155950] (ad_messages) StdoutLine: {'line': b'-- Installing: /home/mark/software/analog_garage/ad_messages/install/ad_messages/lib/python3.12/site-packages/ad_messages/msg/_proximity_s.c\n'}
+[30.156006] (ad_messages) StdoutLine: {'line': b'-- Installing: /home/mark/software/analog_garage/ad_messages/install/ad_messages/lib/python3.12/site-packages/ad_messages/msg/__init__.py\n'}
+[30.156066] (ad_messages) StdoutLine: {'line': b'-- Installing: /home/mark/software/analog_garage/ad_messages/install/ad_messages/lib/python3.12/site-packages/ad_messages/ad_messages_s__rosidl_typesupport_fastrtps_c.so\n'}
+[30.156123] (ad_messages) StdoutLine: {'line': b'-- Installing: /home/mark/software/analog_garage/ad_messages/install/ad_messages/lib/python3.12/site-packages/ad_messages/ad_messages_s__rosidl_typesupport_introspection_c.so\n'}
+[30.156483] (ad_messages) StdoutLine: {'line': b'-- Installing: /home/mark/software/analog_garage/ad_messages/install/ad_messages/lib/python3.12/site-packages/ad_messages/_ad_messages_s.ep.rosidl_typesupport_introspection_c.c\n'}
+[30.156816] (ad_messages) StdoutLine: {'line': b'-- Installing: /home/mark/software/analog_garage/ad_messages/install/ad_messages/lib/python3.12/site-packages/ad_messages/__init__.py\n'}
+[30.192751] (-) TimerEvent: {}
+[30.297362] (-) TimerEvent: {}
+[30.352310] (ad_messages) StdoutLine: {'line': b"Listing '/home/mark/software/analog_garage/ad_messages/install/ad_messages/lib/python3.12/site-packages/ad_messages'...\n"}
+[30.352501] (ad_messages) StdoutLine: {'line': b"Compiling '/home/mark/software/analog_garage/ad_messages/install/ad_messages/lib/python3.12/site-packages/ad_messages/__init__.py'...\n"}
+[30.352566] (ad_messages) StdoutLine: {'line': b"Listing '/home/mark/software/analog_garage/ad_messages/install/ad_messages/lib/python3.12/site-packages/ad_messages/msg'...\n"}
+[30.352657] (ad_messages) StdoutLine: {'line': b"Compiling '/home/mark/software/analog_garage/ad_messages/install/ad_messages/lib/python3.12/site-packages/ad_messages/msg/__init__.py'...\n"}
+[30.352713] (ad_messages) StdoutLine: {'line': b"Compiling '/home/mark/software/analog_garage/ad_messages/install/ad_messages/lib/python3.12/site-packages/ad_messages/msg/_e_stop.py'...\n"}
+[30.352781] (ad_messages) StdoutLine: {'line': b"Compiling '/home/mark/software/analog_garage/ad_messages/install/ad_messages/lib/python3.12/site-packages/ad_messages/msg/_proximity.py'...\n"}
+[30.367861] (ad_messages) StdoutLine: {'line': b'-- Installing: /home/mark/software/analog_garage/ad_messages/install/ad_messages/lib/python3.12/site-packages/ad_messages/ad_messages_s__rosidl_typesupport_fastrtps_c.so\n'}
+[30.368652] (ad_messages) StdoutLine: {'line': b'-- Set non-toolchain portion of runtime path of "/home/mark/software/analog_garage/ad_messages/install/ad_messages/lib/python3.12/site-packages/ad_messages/ad_messages_s__rosidl_typesupport_fastrtps_c.so" to ""\n'}
+[30.369275] (ad_messages) StdoutLine: {'line': b'-- Installing: /home/mark/software/analog_garage/ad_messages/install/ad_messages/lib/python3.12/site-packages/ad_messages/ad_messages_s__rosidl_typesupport_introspection_c.so\n'}
+[30.371962] (ad_messages) StdoutLine: {'line': b'-- Set non-toolchain portion of runtime path of "/home/mark/software/analog_garage/ad_messages/install/ad_messages/lib/python3.12/site-packages/ad_messages/ad_messages_s__rosidl_typesupport_introspection_c.so" to ""\n'}
+[30.372072] (ad_messages) StdoutLine: {'line': b'-- Installing: /home/mark/software/analog_garage/ad_messages/install/ad_messages/lib/python3.12/site-packages/ad_messages/ad_messages_s__rosidl_typesupport_c.so\n'}
+[30.372428] (ad_messages) StdoutLine: {'line': b'-- Set non-toolchain portion of runtime path of "/home/mark/software/analog_garage/ad_messages/install/ad_messages/lib/python3.12/site-packages/ad_messages/ad_messages_s__rosidl_typesupport_c.so" to ""\n'}
+[30.373273] (ad_messages) StdoutLine: {'line': b'-- Installing: /home/mark/software/analog_garage/ad_messages/install/ad_messages/lib/libad_messages__rosidl_generator_py.so\n'}
+[30.373778] (ad_messages) StdoutLine: {'line': b'-- Set non-toolchain portion of runtime path of "/home/mark/software/analog_garage/ad_messages/install/ad_messages/lib/libad_messages__rosidl_generator_py.so" to ""\n'}
+[30.375350] (ad_messages) StdoutLine: {'line': b'-- Up-to-date: /home/mark/software/analog_garage/ad_messages/install/ad_messages/share/ad_messages/msg/Proximity.idl\n'}
+[30.375547] (ad_messages) StdoutLine: {'line': b'-- Installing: /home/mark/software/analog_garage/ad_messages/install/ad_messages/share/ad_messages/msg/EStop.idl\n'}
+[30.375683] (ad_messages) StdoutLine: {'line': b'-- Up-to-date: /home/mark/software/analog_garage/ad_messages/install/ad_messages/share/ad_messages/msg/Proximity.msg\n'}
+[30.375803] (ad_messages) StdoutLine: {'line': b'-- Installing: /home/mark/software/analog_garage/ad_messages/install/ad_messages/share/ad_messages/msg/EStop.msg\n'}
+[30.376076] (ad_messages) StdoutLine: {'line': b'-- Up-to-date: /home/mark/software/analog_garage/ad_messages/install/ad_messages/share/ament_index/resource_index/package_run_dependencies/ad_messages\n'}
+[30.380166] (ad_messages) StdoutLine: {'line': b'-- Installing: /home/mark/software/analog_garage/ad_messages/install/ad_messages/share/ament_index/resource_index/parent_prefix_path/ad_messages\n'}
+[30.380836] (ad_messages) StdoutLine: {'line': b'-- Up-to-date: /home/mark/software/analog_garage/ad_messages/install/ad_messages/share/ad_messages/environment/ament_prefix_path.sh\n'}
+[30.380908] (ad_messages) StdoutLine: {'line': b'-- Up-to-date: /home/mark/software/analog_garage/ad_messages/install/ad_messages/share/ad_messages/environment/ament_prefix_path.dsv\n'}
+[30.380990] (ad_messages) StdoutLine: {'line': b'-- Up-to-date: /home/mark/software/analog_garage/ad_messages/install/ad_messages/share/ad_messages/environment/path.sh\n'}
+[30.381067] (ad_messages) StdoutLine: {'line': b'-- Up-to-date: /home/mark/software/analog_garage/ad_messages/install/ad_messages/share/ad_messages/environment/path.dsv\n'}
+[30.381165] (ad_messages) StdoutLine: {'line': b'-- Up-to-date: /home/mark/software/analog_garage/ad_messages/install/ad_messages/share/ad_messages/local_setup.bash\n'}
+[30.381230] (ad_messages) StdoutLine: {'line': b'-- Up-to-date: /home/mark/software/analog_garage/ad_messages/install/ad_messages/share/ad_messages/local_setup.sh\n'}
+[30.381287] (ad_messages) StdoutLine: {'line': b'-- Up-to-date: /home/mark/software/analog_garage/ad_messages/install/ad_messages/share/ad_messages/local_setup.zsh\n'}
+[30.385819] (ad_messages) StdoutLine: {'line': b'-- Up-to-date: /home/mark/software/analog_garage/ad_messages/install/ad_messages/share/ad_messages/local_setup.dsv\n'}
+[30.385988] (ad_messages) StdoutLine: {'line': b'-- Installing: /home/mark/software/analog_garage/ad_messages/install/ad_messages/share/ad_messages/package.dsv\n'}
+[30.386155] (ad_messages) StdoutLine: {'line': b'-- Up-to-date: /home/mark/software/analog_garage/ad_messages/install/ad_messages/share/ament_index/resource_index/packages/ad_messages\n'}
+[30.386255] (ad_messages) StdoutLine: {'line': b'-- Up-to-date: /home/mark/software/analog_garage/ad_messages/install/ad_messages/share/ad_messages/cmake/export_ad_messages__rosidl_generator_cExport.cmake\n'}
+[30.386316] (ad_messages) StdoutLine: {'line': b'-- Up-to-date: /home/mark/software/analog_garage/ad_messages/install/ad_messages/share/ad_messages/cmake/export_ad_messages__rosidl_generator_cExport-noconfig.cmake\n'}
+[30.389786] (ad_messages) StdoutLine: {'line': b'-- Up-to-date: /home/mark/software/analog_garage/ad_messages/install/ad_messages/share/ad_messages/cmake/export_ad_messages__rosidl_typesupport_fastrtps_cExport.cmake\n'}
+[30.389969] (ad_messages) StdoutLine: {'line': b'-- Up-to-date: /home/mark/software/analog_garage/ad_messages/install/ad_messages/share/ad_messages/cmake/export_ad_messages__rosidl_typesupport_fastrtps_cExport-noconfig.cmake\n'}
+[30.390371] (ad_messages) StdoutLine: {'line': b'-- Up-to-date: /home/mark/software/analog_garage/ad_messages/install/ad_messages/share/ad_messages/cmake/export_ad_messages__rosidl_generator_cppExport.cmake\n'}
+[30.390482] (ad_messages) StdoutLine: {'line': b'-- Up-to-date: /home/mark/software/analog_garage/ad_messages/install/ad_messages/share/ad_messages/cmake/export_ad_messages__rosidl_typesupport_fastrtps_cppExport.cmake\n'}
+[30.390618] (ad_messages) StdoutLine: {'line': b'-- Up-to-date: /home/mark/software/analog_garage/ad_messages/install/ad_messages/share/ad_messages/cmake/export_ad_messages__rosidl_typesupport_fastrtps_cppExport-noconfig.cmake\n'}
+[30.390771] (ad_messages) StdoutLine: {'line': b'-- Up-to-date: /home/mark/software/analog_garage/ad_messages/install/ad_messages/share/ad_messages/cmake/ad_messages__rosidl_typesupport_introspection_cExport.cmake\n'}
+[30.391003] (ad_messages) StdoutLine: {'line': b'-- Up-to-date: /home/mark/software/analog_garage/ad_messages/install/ad_messages/share/ad_messages/cmake/ad_messages__rosidl_typesupport_introspection_cExport-noconfig.cmake\n'}
+[30.393814] (ad_messages) StdoutLine: {'line': b'-- Up-to-date: /home/mark/software/analog_garage/ad_messages/install/ad_messages/share/ad_messages/cmake/ad_messages__rosidl_typesupport_cExport.cmake\n'}
+[30.393945] (ad_messages) StdoutLine: {'line': b'-- Up-to-date: /home/mark/software/analog_garage/ad_messages/install/ad_messages/share/ad_messages/cmake/ad_messages__rosidl_typesupport_cExport-noconfig.cmake\n'}
+[30.394368] (ad_messages) StdoutLine: {'line': b'-- Up-to-date: /home/mark/software/analog_garage/ad_messages/install/ad_messages/share/ad_messages/cmake/ad_messages__rosidl_typesupport_introspection_cppExport.cmake\n'}
+[30.394559] (ad_messages) StdoutLine: {'line': b'-- Up-to-date: /home/mark/software/analog_garage/ad_messages/install/ad_messages/share/ad_messages/cmake/ad_messages__rosidl_typesupport_introspection_cppExport-noconfig.cmake\n'}
+[30.394890] (ad_messages) StdoutLine: {'line': b'-- Up-to-date: /home/mark/software/analog_garage/ad_messages/install/ad_messages/share/ad_messages/cmake/ad_messages__rosidl_typesupport_cppExport.cmake\n'}
+[30.395002] (ad_messages) StdoutLine: {'line': b'-- Up-to-date: /home/mark/software/analog_garage/ad_messages/install/ad_messages/share/ad_messages/cmake/ad_messages__rosidl_typesupport_cppExport-noconfig.cmake\n'}
+[30.396425] (ad_messages) StdoutLine: {'line': b'-- Up-to-date: /home/mark/software/analog_garage/ad_messages/install/ad_messages/share/ad_messages/cmake/export_ad_messages__rosidl_generator_pyExport.cmake\n'}
+[30.396556] (ad_messages) StdoutLine: {'line': b'-- Up-to-date: /home/mark/software/analog_garage/ad_messages/install/ad_messages/share/ad_messages/cmake/export_ad_messages__rosidl_generator_pyExport-noconfig.cmake\n'}
+[30.396652] (ad_messages) StdoutLine: {'line': b'-- Installing: /home/mark/software/analog_garage/ad_messages/install/ad_messages/share/ad_messages/cmake/rosidl_cmake-extras.cmake\n'}
+[30.396717] (ad_messages) StdoutLine: {'line': b'-- Up-to-date: /home/mark/software/analog_garage/ad_messages/install/ad_messages/share/ad_messages/cmake/ament_cmake_export_dependencies-extras.cmake\n'}
+[30.396775] (ad_messages) StdoutLine: {'line': b'-- Up-to-date: /home/mark/software/analog_garage/ad_messages/install/ad_messages/share/ad_messages/cmake/ament_cmake_export_include_directories-extras.cmake\n'}
+[30.396829] (ad_messages) StdoutLine: {'line': b'-- Up-to-date: /home/mark/software/analog_garage/ad_messages/install/ad_messages/share/ad_messages/cmake/ament_cmake_export_libraries-extras.cmake\n'}
+[30.396883] (ad_messages) StdoutLine: {'line': b'-- Up-to-date: /home/mark/software/analog_garage/ad_messages/install/ad_messages/share/ad_messages/cmake/ament_cmake_export_targets-extras.cmake\n'}
+[30.396940] (ad_messages) StdoutLine: {'line': b'-- Up-to-date: /home/mark/software/analog_garage/ad_messages/install/ad_messages/share/ad_messages/cmake/rosidl_cmake_export_typesupport_targets-extras.cmake\n'}
+[30.396993] (ad_messages) StdoutLine: {'line': b'-- Up-to-date: /home/mark/software/analog_garage/ad_messages/install/ad_messages/share/ad_messages/cmake/rosidl_cmake_export_typesupport_libraries-extras.cmake\n'}
+[30.397047] (ad_messages) StdoutLine: {'line': b'-- Up-to-date: /home/mark/software/analog_garage/ad_messages/install/ad_messages/share/ad_messages/cmake/ad_messagesConfig.cmake\n'}
+[30.397099] (ad_messages) StdoutLine: {'line': b'-- Up-to-date: /home/mark/software/analog_garage/ad_messages/install/ad_messages/share/ad_messages/cmake/ad_messagesConfig-version.cmake\n'}
+[30.397152] (ad_messages) StdoutLine: {'line': b'-- Up-to-date: /home/mark/software/analog_garage/ad_messages/install/ad_messages/share/ad_messages/package.xml\n'}
+[30.399698] (-) TimerEvent: {}
+[30.417771] (ad_messages) CommandEnded: {'returncode': 0}
+[30.500392] (-) TimerEvent: {}
+[30.554914] (ad_messages) JobEnded: {'identifier': 'ad_messages', 'rc': 0}
+[30.555282] (-) EventReactorShutdown: {}

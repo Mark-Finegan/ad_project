@@ -1,0 +1,35 @@
+[0.013s] Invoking command in '/home/mark/software/analog_garage/ad_messages/build/ad_messages': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake /home/mark/software/analog_garage/ad_messages -DCMAKE_INSTALL_PREFIX=/home/mark/software/analog_garage/ad_messages/install/ad_messages
+[0.054s] -- Found ament_cmake: 2.5.4 (/opt/ros/jazzy/share/ament_cmake/cmake)
+[0.383s] -- Found rosidl_default_generators: 1.6.0 (/opt/ros/jazzy/share/rosidl_default_generators/cmake)
+[0.385s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[0.452s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[0.492s] -- Found rosidl_adapter: 4.6.6 (/opt/ros/jazzy/share/rosidl_adapter/cmake)
+[1.297s] -- Found ament_cmake_ros: 0.12.0 (/opt/ros/jazzy/share/ament_cmake_ros/cmake)
+[2.010s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[3.029s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[3.036s] -- Found python_cmake_module: 0.11.1 (/opt/ros/jazzy/share/python_cmake_module/cmake)
+[3.208s] -- Found PythonExtra: /usr/bin/python3  
+[3.868s] -- Found Python3: /usr/bin/python3 (found version "3.12.3") found components: Interpreter Development NumPy Development.Module Development.Embed 
+[3.958s] -- Configuring done (3.9s)
+[4.044s] -- Generating done (0.1s)
+[4.095s] -- Build files have been written to: /home/mark/software/analog_garage/ad_messages/build/ad_messages
+[4.100s] Invoked command in '/home/mark/software/analog_garage/ad_messages/build/ad_messages' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake /home/mark/software/analog_garage/ad_messages -DCMAKE_INSTALL_PREFIX=/home/mark/software/analog_garage/ad_messages/install/ad_messages
+[4.102s] Invoking command in '/home/mark/software/analog_garage/ad_messages/build/ad_messages': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/mark/software/analog_garage/ad_messages/build/ad_messages -- -j1 -l1
+[4.156s] [  2%] [34m[1mGenerating type hashes for ROS interfaces[0m
+[9.672s] Traceback (most recent call last):
+[9.674s]   File "/opt/ros/jazzy/lib/rosidl_generator_type_description/rosidl_generator_type_description", line 50, in <module>
+[9.676s]     sys.exit(main())
+[9.676s]              ^^^^^^
+[9.676s]   File "/opt/ros/jazzy/lib/rosidl_generator_type_description/rosidl_generator_type_description", line 46, in main
+[9.689s]     generate_type_hash(args.generator_arguments_file)
+[9.689s]   File "/opt/ros/jazzy/lib/python3.12/site-packages/rosidl_generator_type_description/__init__.py", line 162, in generate_type_hash
+[9.690s]     with include_path.open('r') as include_file:
+[9.690s]          ^^^^^^^^^^^^^^^^^^^^^^
+[9.690s]   File "/usr/lib/python3.12/pathlib.py", line 1015, in open
+[9.690s]     return io.open(self, mode, buffering, encoding, errors, newline)
+[9.690s]            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[9.690s] FileNotFoundError: [Errno 2] No such file or directory: '/home/mark/software/analog_garage/ad_messages/build/ad_messages/rosidl_generator_type_description/ad_messages/msg/Header.json'
+[9.884s] gmake[2]: *** [CMakeFiles/ad_messages__rosidl_generator_type_description.dir/build.make:75: rosidl_generator_type_description/ad_messages/msg/Proximity.json] Error 1
+[9.886s] gmake[1]: *** [CMakeFiles/Makefile2:215: CMakeFiles/ad_messages__rosidl_generator_type_description.dir/all] Error 2
+[9.887s] gmake: *** [Makefile:146: all] Error 2
+[9.899s] Invoked command in '/home/mark/software/analog_garage/ad_messages/build/ad_messages' returned '2': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/mark/software/analog_garage/ad_messages/build/ad_messages -- -j1 -l1

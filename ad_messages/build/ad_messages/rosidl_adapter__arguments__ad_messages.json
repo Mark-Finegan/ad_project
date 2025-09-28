@@ -1,0 +1,8 @@
+{
+  "package_name": "ad_messages",
+  "non_idl_tuples": [
+    "/home/mark/software/analog_garage/ad_messages:msg/Proximity.msg",
+    "/home/mark/software/analog_garage/ad_messages:msg/EStop.msg",
+    "/home/mark/software/analog_garage/ad_messages:msg/SpeedControl.msg"
+  ]
+}

@@ -1,0 +1,6 @@
+msg/EStop.idl
+msg/EStop.msg
+msg/Proximity.idl
+msg/Proximity.msg
+msg/SpeedControl.idl
+msg/SpeedControl.msg

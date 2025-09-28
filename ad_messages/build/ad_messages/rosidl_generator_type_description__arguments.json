@@ -1,0 +1,13 @@
+{
+  "package_name": "ad_messages",
+  "output_dir": "/home/mark/software/analog_garage/ad_messages/build/ad_messages/rosidl_generator_type_description/ad_messages",
+  "idl_tuples": [
+    "/home/mark/software/analog_garage/ad_messages/build/ad_messages/rosidl_adapter/ad_messages:msg/Proximity.idl",
+    "/home/mark/software/analog_garage/ad_messages/build/ad_messages/rosidl_adapter/ad_messages:msg/EStop.idl",
+    "/home/mark/software/analog_garage/ad_messages/build/ad_messages/rosidl_adapter/ad_messages:msg/SpeedControl.idl"
+  ],
+  "include_paths": [
+    "std_msgs:/opt/ros/jazzy/share/std_msgs",
+    "builtin_interfaces:/opt/ros/jazzy/share/builtin_interfaces"
+  ]
+}

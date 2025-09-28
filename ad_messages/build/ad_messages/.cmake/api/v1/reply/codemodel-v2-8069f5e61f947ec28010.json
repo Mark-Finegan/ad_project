@@ -1,0 +1,242 @@
+{
+	"configurations" : 
+	[
+		{
+			"directories" : 
+			[
+				{
+					"build" : ".",
+					"childIndexes" : 
+					[
+						1
+					],
+					"hasInstallRule" : true,
+					"jsonFile" : "directory-.-c345203515e0ff5a6802.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.20"
+					},
+					"projectIndex" : 0,
+					"source" : ".",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						3,
+						4,
+						5,
+						6,
+						7,
+						8,
+						9,
+						10,
+						11,
+						12,
+						13,
+						14,
+						15,
+						16,
+						17,
+						18
+					]
+				},
+				{
+					"build" : "ad_messages__py",
+					"jsonFile" : "directory-ad_messages__py-89ecb07593c45bec7b0c.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.20"
+					},
+					"parentIndex" : 0,
+					"projectIndex" : 0,
+					"source" : "build/ad_messages/ad_messages__py",
+					"targetIndexes" : 
+					[
+						2
+					]
+				}
+			],
+			"name" : "",
+			"projects" : 
+			[
+				{
+					"directoryIndexes" : 
+					[
+						0,
+						1
+					],
+					"name" : "ad_messages",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3,
+						4,
+						5,
+						6,
+						7,
+						8,
+						9,
+						10,
+						11,
+						12,
+						13,
+						14,
+						15,
+						16,
+						17,
+						18
+					]
+				}
+			],
+			"targets" : 
+			[
+				{
+					"directoryIndex" : 0,
+					"id" : "ad_messages::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-ad_messages-e302a5c73286d4013d05.json",
+					"name" : "ad_messages",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "ad_messages__cpp::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-ad_messages__cpp-d912245c895044d2d4eb.json",
+					"name" : "ad_messages__cpp",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 1,
+					"id" : "ad_messages__py::@2109fa16c8908bf18101",
+					"jsonFile" : "target-ad_messages__py-095758d9ca52c78d4166.json",
+					"name" : "ad_messages__py",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "ad_messages__rosidl_generator_c::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-ad_messages__rosidl_generator_c-fb6ed7f9e4fdbaaceda0.json",
+					"name" : "ad_messages__rosidl_generator_c",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "ad_messages__rosidl_generator_py::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-ad_messages__rosidl_generator_py-3b6f8341ce671ccdb97a.json",
+					"name" : "ad_messages__rosidl_generator_py",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "ad_messages__rosidl_generator_type_description::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-ad_messages__rosidl_generator_type_description-0c92c3702ea36cda1541.json",
+					"name" : "ad_messages__rosidl_generator_type_description",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "ad_messages__rosidl_typesupport_c::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-ad_messages__rosidl_typesupport_c-f89900c2f61c0d1c5674.json",
+					"name" : "ad_messages__rosidl_typesupport_c",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "ad_messages__rosidl_typesupport_cpp::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-ad_messages__rosidl_typesupport_cpp-1196469e32f8076fc4ae.json",
+					"name" : "ad_messages__rosidl_typesupport_cpp",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "ad_messages__rosidl_typesupport_fastrtps_c::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-ad_messages__rosidl_typesupport_fastrtps_c-f3652f5b72cd4bd7cfb8.json",
+					"name" : "ad_messages__rosidl_typesupport_fastrtps_c",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "ad_messages__rosidl_typesupport_fastrtps_cpp::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-ad_messages__rosidl_typesupport_fastrtps_cpp-b4539acf286e398d8f64.json",
+					"name" : "ad_messages__rosidl_typesupport_fastrtps_cpp",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "ad_messages__rosidl_typesupport_introspection_c::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-ad_messages__rosidl_typesupport_introspection_c-e4b6f42910c394c08b85.json",
+					"name" : "ad_messages__rosidl_typesupport_introspection_c",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "ad_messages__rosidl_typesupport_introspection_cpp::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-ad_messages__rosidl_typesupport_introspection_cpp-bf20dafddfd8a399ea48.json",
+					"name" : "ad_messages__rosidl_typesupport_introspection_cpp",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "ad_messages_s__rosidl_typesupport_c::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-ad_messages_s__rosidl_typesupport_c-af2b58e64afa254e4d93.json",
+					"name" : "ad_messages_s__rosidl_typesupport_c",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "ad_messages_s__rosidl_typesupport_fastrtps_c::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-ad_messages_s__rosidl_typesupport_fastrtps_c-171ddf82da9b87d745e2.json",
+					"name" : "ad_messages_s__rosidl_typesupport_fastrtps_c",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "ad_messages_s__rosidl_typesupport_introspection_c::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-ad_messages_s__rosidl_typesupport_introspection_c-9ba3e2e96d21f0c515c4.json",
+					"name" : "ad_messages_s__rosidl_typesupport_introspection_c",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "ad_messages_uninstall::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-ad_messages_uninstall-818bfdaa7237a476e39d.json",
+					"name" : "ad_messages_uninstall",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "ament_cmake_python_build_ad_messages_egg::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-ament_cmake_python_build_ad_messages_egg-464838e3c6e6b068b066.json",
+					"name" : "ament_cmake_python_build_ad_messages_egg",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "ament_cmake_python_copy_ad_messages::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-ament_cmake_python_copy_ad_messages-8d17a4e81c2223123b5f.json",
+					"name" : "ament_cmake_python_copy_ad_messages",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "uninstall::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-uninstall-9c94b0b0aaceca1f1e11.json",
+					"name" : "uninstall",
+					"projectIndex" : 0
+				}
+			]
+		}
+	],
+	"kind" : "codemodel",
+	"paths" : 
+	{
+		"build" : "/home/mark/software/analog_garage/ad_messages/build/ad_messages",
+		"source" : "/home/mark/software/analog_garage/ad_messages"
+	},
+	"version" : 
+	{
+		"major" : 2,
+		"minor" : 6
+	}
+}
